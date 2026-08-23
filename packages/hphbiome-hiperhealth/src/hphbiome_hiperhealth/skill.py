@@ -1,23 +1,32 @@
 from __future__ import annotations
 
-from typing import Any
+from collections.abc import Mapping, Sequence, Set
+from typing import Any, cast
 
 from hiperhealth.pipeline import BaseSkill, Inquiry, SkillMetadata, Stage
 from hiperhealth.pipeline.context import PipelineContext
 
 from hphbiome import (
-    __version__ as hphbiome_version,
-)
-from hphbiome import (
+    KnowledgeCollection,
     build_biome_context,
     build_prompt_fragment,
+    build_structured_knowledge_context,
+    build_text_knowledge_context,
     field_description,
     field_label,
     missing_recommended_fields,
+    retrieve_knowledge,
+)
+from hphbiome import (
+    __version__ as hphbiome_version,
 )
 
 DIAGNOSIS_STAGE = 'diagnosis'
 TREATMENT_STAGE = 'treatment'
+
+KNOWLEDGE_QUERY_KEY = 'hphbiome_query'
+KNOWLEDGE_REVIEW_STATUSES_KEY = 'hphbiome_allowed_review_statuses'
+KNOWLEDGE_LIMIT_KEY = 'hphbiome_limit'
 
 
 def _stage_value(stage: str | Stage) -> str:
@@ -25,8 +34,44 @@ def _stage_value(stage: str | Stage) -> str:
     return str(value)
 
 
+def _knowledge_query_options(
+    ctx: PipelineContext,
+) -> tuple[str, Sequence[str] | Set[str], int | None] | None:
+    run_kwargs = ctx.extras.get('_run_kwargs', {})
+    if not isinstance(run_kwargs, Mapping):
+        return None
+
+    query = run_kwargs.get(KNOWLEDGE_QUERY_KEY)
+    allowed_review_statuses = run_kwargs.get(KNOWLEDGE_REVIEW_STATUSES_KEY)
+    if query is None or allowed_review_statuses is None:
+        return None
+
+    return (
+        cast(str, query),
+        cast(Sequence[str] | Set[str], allowed_review_statuses),
+        cast(int | None, run_kwargs.get(KNOWLEDGE_LIMIT_KEY)),
+    )
+
+
 class HPHBiomeSkill(BaseSkill):
-    def __init__(self) -> None:
+    """HiperHealth adapter with optional explicit curated-knowledge queries.
+
+    Supply a ``KnowledgeCollection`` at construction time to configure the
+    backend. Retrieval runs only when HiperHealth stage kwargs include both
+    ``hphbiome_query`` and ``hphbiome_allowed_review_statuses``. An optional
+    ``hphbiome_limit`` is applied after deterministic ranking.
+    """
+
+    def __init__(
+        self,
+        collection: KnowledgeCollection | None = None,
+    ) -> None:
+        if collection is not None and not isinstance(
+            collection, KnowledgeCollection
+        ):
+            raise TypeError('collection must be a KnowledgeCollection')
+
+        self._knowledge_collection = collection
         super().__init__(
             SkillMetadata(
                 name='hphbiome',
@@ -100,7 +145,31 @@ class HPHBiomeSkill(BaseSkill):
             return ctx
 
         stage_results = ctx.results.setdefault(stage_key, {})
-        stage_results['hphbiome'] = build_biome_context(ctx.patient)
+        biome_result = build_biome_context(ctx.patient)
+
+        query_options = _knowledge_query_options(ctx)
+        if (
+            self._knowledge_collection is not None
+            and query_options is not None
+        ):
+            query, allowed_review_statuses, limit = query_options
+            knowledge_results = retrieve_knowledge(
+                self._knowledge_collection,
+                query,
+                allowed_review_statuses=allowed_review_statuses,
+                limit=limit,
+            )
+            biome_result['curated_knowledge'] = {
+                'results': [result.to_dict() for result in knowledge_results],
+                'structured_context': build_structured_knowledge_context(
+                    knowledge_results
+                ),
+                'text_context': build_text_knowledge_context(
+                    knowledge_results
+                ),
+            }
+
+        stage_results['hphbiome'] = biome_result
         return ctx
 
 
