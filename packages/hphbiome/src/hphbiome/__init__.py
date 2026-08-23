@@ -6,7 +6,9 @@ from hphbiome.article import ArticleText, load_article_texts
 from hphbiome.chunking import ArticleChunk, chunk_article_texts
 from hphbiome.collection import KnowledgeCollection
 from hphbiome.context import (
+    build_structured_article_chunk_context,
     build_structured_knowledge_context,
+    build_text_article_chunk_context,
     build_text_knowledge_context,
 )
 from hphbiome.core import (
@@ -61,7 +63,9 @@ __all__ = [
     '__version__',
     'build_biome_context',
     'build_prompt_fragment',
+    'build_structured_article_chunk_context',
     'build_structured_knowledge_context',
+    'build_text_article_chunk_context',
     'build_text_knowledge_context',
     'chunk_article_texts',
     'field_description',
