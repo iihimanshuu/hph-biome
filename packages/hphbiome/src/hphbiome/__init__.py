@@ -27,6 +27,8 @@ from hphbiome.serialization import (
     knowledge_collection_from_json,
     knowledge_collection_to_dict,
     knowledge_collection_to_json,
+    load_knowledge_collection_json,
+    save_knowledge_collection_json,
 )
 
 
@@ -61,6 +63,8 @@ __all__ = [
     'knowledge_collection_to_dict',
     'knowledge_collection_to_json',
     'load_article_texts',
+    'load_knowledge_collection_json',
     'missing_recommended_fields',
     'retrieve_knowledge',
+    'save_knowledge_collection_json',
 ]

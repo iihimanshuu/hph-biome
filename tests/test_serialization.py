@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pytest
 
 from hphbiome import (
@@ -9,6 +11,8 @@ from hphbiome import (
     knowledge_collection_from_json,
     knowledge_collection_to_dict,
     knowledge_collection_to_json,
+    load_knowledge_collection_json,
+    save_knowledge_collection_json,
 )
 
 
@@ -413,3 +417,144 @@ def test_from_json_preserves_nested_domain_error() -> None:
         match=r'^records\[0\]: review_status must not be blank$',
     ):
         knowledge_collection_from_json(invalid)
+
+
+def test_json_file_save_and_load_round_trip_preserves_provenance(
+    tmp_path: Path,
+) -> None:
+    collection = make_collection()
+    path = tmp_path / 'fictional-knowledge.json'
+
+    save_knowledge_collection_json(collection, str(path))
+    reconstructed = load_knowledge_collection_json(path)
+
+    assert reconstructed == collection
+    assert [record.id for record in reconstructed.records] == [
+        'fictional-record-b',
+        'fictional-record-a',
+    ]
+    assert reconstructed.resolve_references('fictional-record-b') == (
+        collection.references[1],
+        collection.references[0],
+    )
+
+
+def test_saved_json_file_matches_deterministic_utf8_text(
+    tmp_path: Path,
+) -> None:
+    reference = ScientificReference(
+        title='Fictional café source',
+        authors=['Zoë Example'],
+        source='Imaginary Unicode Review',
+        identifier='fictional-id:unicode-file',
+    )
+    record = CuratedKnowledgeRecord(
+        id='fictional-record-unicode-file',
+        title='Fictional café title',
+        synthesis='Fictional synthesis with Δ and 日本語.',
+        references=['fictional-id:unicode-file'],
+        review_status='fictional-reviewed',
+    )
+    collection = KnowledgeCollection(
+        records=[record],
+        references=[reference],
+    )
+    path = tmp_path / 'fictional-unicode.json'
+
+    save_knowledge_collection_json(collection, path)
+
+    expected = knowledge_collection_to_json(collection)
+    assert path.read_bytes() == expected.encode('utf-8')
+    assert load_knowledge_collection_json(str(path)) == collection
+
+
+def test_save_overwrites_an_existing_regular_file(tmp_path: Path) -> None:
+    collection = make_collection()
+    path = tmp_path / 'fictional-knowledge.json'
+    path.write_text('stale fictional content', encoding='utf-8')
+
+    save_knowledge_collection_json(collection, path)
+
+    assert path.read_bytes() == knowledge_collection_to_json(
+        collection
+    ).encode('utf-8')
+
+
+def test_save_rejects_a_missing_parent_directory(tmp_path: Path) -> None:
+    path = tmp_path / 'missing' / 'fictional-knowledge.json'
+
+    with pytest.raises(FileNotFoundError) as error:
+        save_knowledge_collection_json(KnowledgeCollection(), path)
+
+    assert str(error.value) == (
+        'parent directory for knowledge collection JSON does not exist: '
+        f'{str(path.parent)!r}'
+    )
+
+
+def test_load_rejects_a_missing_file(tmp_path: Path) -> None:
+    path = tmp_path / 'missing.json'
+
+    with pytest.raises(FileNotFoundError) as error:
+        load_knowledge_collection_json(path)
+
+    assert str(error.value) == (
+        f'knowledge collection JSON file does not exist: {str(path)!r}'
+    )
+
+
+def test_save_rejects_a_directory_path(tmp_path: Path) -> None:
+    with pytest.raises(IsADirectoryError) as error:
+        save_knowledge_collection_json(KnowledgeCollection(), tmp_path)
+
+    assert str(error.value) == (
+        f'knowledge collection JSON path is a directory: {str(tmp_path)!r}'
+    )
+
+
+def test_load_rejects_a_directory_path(tmp_path: Path) -> None:
+    with pytest.raises(IsADirectoryError) as error:
+        load_knowledge_collection_json(tmp_path)
+
+    assert str(error.value) == (
+        f'knowledge collection JSON path is not a file: {str(tmp_path)!r}'
+    )
+
+
+def test_load_reports_invalid_json_with_the_path(tmp_path: Path) -> None:
+    path = tmp_path / 'invalid.json'
+    path.write_text('{not-json}', encoding='utf-8')
+
+    with pytest.raises(ValueError) as error:
+        load_knowledge_collection_json(path)
+
+    assert str(error.value) == (
+        f'knowledge collection JSON file {str(path)!r}: invalid knowledge '
+        'collection JSON at line 1, column 2: Expecting property name '
+        'enclosed in double quotes'
+    )
+
+
+def test_load_reports_non_object_json_with_the_path(tmp_path: Path) -> None:
+    path = tmp_path / 'array.json'
+    path.write_text('[]', encoding='utf-8')
+
+    with pytest.raises(TypeError) as error:
+        load_knowledge_collection_json(path)
+
+    assert str(error.value) == (
+        f'knowledge collection JSON file {str(path)!r}: knowledge collection '
+        'JSON must contain an object at the top level'
+    )
+
+
+def test_load_rejects_invalid_utf8_with_the_path(tmp_path: Path) -> None:
+    path = tmp_path / 'invalid-utf8.json'
+    path.write_bytes(b'{"schema_version": \xff}')
+
+    with pytest.raises(ValueError) as error:
+        load_knowledge_collection_json(path)
+
+    assert str(error.value) == (
+        f'knowledge collection JSON file {str(path)!r} is not valid UTF-8'
+    )

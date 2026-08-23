@@ -3,6 +3,8 @@ from __future__ import annotations
 import json
 
 from collections.abc import Mapping, Sequence
+from os import PathLike
+from pathlib import Path
 from typing import cast
 
 from hphbiome.collection import KnowledgeCollection
@@ -156,3 +158,62 @@ def knowledge_collection_from_json(value: str) -> KnowledgeCollection:
         )
 
     return knowledge_collection_from_dict(cast(Mapping[str, object], parsed))
+
+
+def save_knowledge_collection_json(
+    collection: KnowledgeCollection,
+    path: str | PathLike[str],
+) -> None:
+    """Save deterministic UTF-8 JSON to ``path``.
+
+    Existing regular files are overwritten. Parent directories are not
+    created automatically.
+    """
+    serialized = knowledge_collection_to_json(collection)
+    target = Path(path)
+
+    if not target.parent.is_dir():
+        raise FileNotFoundError(
+            'parent directory for knowledge collection JSON does not exist: '
+            f'{str(target.parent)!r}'
+        )
+    if target.is_dir():
+        raise IsADirectoryError(
+            f'knowledge collection JSON path is a directory: {str(target)!r}'
+        )
+
+    target.write_bytes(serialized.encode('utf-8'))
+
+
+def load_knowledge_collection_json(
+    path: str | PathLike[str],
+) -> KnowledgeCollection:
+    """Load and validate a knowledge collection from a UTF-8 JSON file."""
+    source = Path(path)
+    if not source.exists():
+        raise FileNotFoundError(
+            f'knowledge collection JSON file does not exist: {str(source)!r}'
+        )
+    if not source.is_file():
+        raise IsADirectoryError(
+            f'knowledge collection JSON path is not a file: {str(source)!r}'
+        )
+
+    try:
+        value = source.read_bytes().decode('utf-8')
+    except UnicodeDecodeError as error:
+        raise ValueError(
+            f'knowledge collection JSON file {str(source)!r} is not valid '
+            'UTF-8'
+        ) from error
+
+    try:
+        return knowledge_collection_from_json(value)
+    except TypeError as error:
+        raise TypeError(
+            f'knowledge collection JSON file {str(source)!r}: {error}'
+        ) from error
+    except ValueError as error:
+        raise ValueError(
+            f'knowledge collection JSON file {str(source)!r}: {error}'
+        ) from error
