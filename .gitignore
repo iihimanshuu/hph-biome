@@ -154,3 +154,7 @@ docs/data
 # AI
 PLAN.md
 .codex
+
+# Local-only curated article source material
+/examples/curated_articles/local-only/
+/examples/curated_articles/*.pdf

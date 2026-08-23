@@ -1,0 +1,294 @@
+Record ID: fmt-gut-microbiome-ghani-2024
+Title: Faecal (or intestinal) microbiota transplant: a tool for repairing the gut microbiome
+Authors: Rohma Ghani; Despoina Chrysostomou; Lauren A. Roberts; Madhumitha Pandiaraja; Julian R. Marchesi; Benjamin H. Mullish
+Source: Gut Microbes
+Year: 2024
+Volume: 16
+Issue: 1
+Article: 2423026
+DOI: 10.1080/19490976.2024.2423026
+Article type: Review
+Text type: Curated summary prepared from the source article
+Review status: draft
+License of source article: Creative Commons Attribution 4.0 (CC BY 4.0)
+Redistribution basis for this file: Original summarized text; the source article is not reproduced verbatim.
+
+SUMMARY
+
+This review evaluates faecal microbiota transplantation (FMT), also called intestinal microbiota transplantation (IMT), as a strategy for restoring a disrupted gut microbiome. It emphasizes that the strongest and clearest clinical evidence for FMT is in recurrent Clostridioides difficile infection (rCDI), where FMT has become part of treatment algorithms in several guidelines. The review also considers a wide range of non-CDI uses, but stresses that efficacy outside recurrent CDI is substantially more variable and that routine use in most other indications is not currently established.
+
+The article focuses on clinical, biological, and procedural factors that may influence FMT success, including donor and recipient characteristics, diet, microbiome engraftment, microbial functionality, treatment timing, route of administration, dosing, processing conditions, and single- versus multi-donor preparations. It also presents FMT as a translational discovery tool that can help identify mechanisms and support development of more targeted next-generation microbiome therapeutics.
+
+STRONGEST EVIDENCE: RECURRENT CLOSTRIDIOIDES DIFFICILE INFECTION
+
+The most established use of FMT is recurrent Clostridioides difficile infection.
+
+Recurrent CDI often follows antibiotic-related disruption of the gut microbiome. FMT attempts to restore the disrupted ecosystem by transferring a complex microbial community from a screened donor.
+
+The review notes that systematic reviews and meta-analyses show FMT to be more effective than antibiotics alone for recurrent CDI. However, FMT is not universally successful: some patients require repeat treatment, and a minority do not achieve remission despite multiple administrations.
+
+The factors responsible for failure are incompletely understood. Severe CDI, prior CDI-related hospitalization, inpatient status, and inadequate bowel preparation have been associated with failure in some analyses, while several other demographic or comorbidity-related variables have not shown consistent associations.
+
+NON-CDI INDICATIONS
+
+FMT has been investigated in a broad range of non-CDI conditions, including inflammatory bowel disease, irritable bowel syndrome, metabolic disorders, liver disease, hematopoietic cell transplantation settings, multidrug-resistant organism carriage, and other microbiome-associated conditions.
+
+The review stresses that outcomes in these settings are much less consistent than in recurrent CDI. Some randomized trials have shown promising signals, but overall success is lower and routine use is generally not recommended outside established indications.
+
+The article cautions against assuming that a disease-associated microbiome difference necessarily means that the microbiome makes a major causal contribution to that disease. In some conditions, microbiome findings may be associative, weakly causal, or secondary to other disease processes. If the microbiome contributes only modestly to a condition, FMT may not provide a meaningful therapeutic effect.
+
+DONOR SELECTION
+
+Basic donor characteristics such as age, sex, or whether the donor is related to the recipient have not consistently predicted FMT efficacy in recurrent CDI.
+
+Some studies have attempted to identify “superdonors” based on favorable clinical characteristics or presumed beneficial microbiome features. Although individual studies have reported striking responses, these results have not been consistently reproduced across trials.
+
+The review therefore emphasizes that a universally optimal or “healthy” microbiome remains difficult to define.
+
+Selecting donors based on extreme phenotypes also carries risk because undesirable traits may theoretically be transferred along with beneficial ones. Donor selection should therefore balance potential biological advantage against safety and uncertainty.
+
+DONOR–RECIPIENT MATCHING
+
+The review considers whether better matching between donors and recipients could improve outcomes.
+
+Potential matching factors include:
+
+- host clinical characteristics;
+- microbiome composition;
+- microbiome functionality;
+- immune characteristics;
+- diet;
+- host genetics;
+- disease-specific biology.
+
+At present, these approaches are not sufficiently validated to support a general donor-recipient matching algorithm.
+
+DIET AND FMT OUTCOME
+
+Diet may influence the success of FMT by affecting the recipient gut environment and the growth or persistence of transplanted microorganisms.
+
+Studies reviewed include interventions involving fermentable fiber, Mediterranean-style diets, vegan donors, and micronutrients.
+
+Results are mixed. For example, some studies have suggested that specific dietary strategies may improve metabolic or microbiome-related outcomes, while others found little or no added benefit.
+
+The review concludes that diet may be an important modifier of FMT outcome, but current evidence is not straightforward enough to support universal dietary recommendations around FMT.
+
+MICROBIOME ENGRAFTMENT
+
+Engraftment refers to donor microorganisms becoming incorporated into the recipient microbiome after FMT.
+
+Some meta-analyses have found a relationship between greater donor microbial engraftment and clinical success. Other studies found that this relationship was disease-specific or not clearly associated with outcome.
+
+These inconsistencies may reflect differences in disease indication, study design, microbiome-analysis methods, antibiotic exposure, route of administration, and other confounders.
+
+A consistent observation in recurrent CDI is that microbiome alpha diversity often increases after FMT and can approach levels seen in healthy donors. In non-CDI conditions, increased diversity is also frequently observed, but a rise in diversity does not always correspond directly with clinical success.
+
+MICROBIOME COMPOSITION AND FUNCTIONALITY
+
+The review argues that microbial function may ultimately be as important as taxonomic composition.
+
+Rather than selecting donors only because they contain certain bacterial species, future approaches may examine whether the donor microbiome performs useful functions, such as:
+
+- producing short-chain fatty acids;
+- metabolizing bile acids;
+- maintaining colonization resistance;
+- supporting gut barrier integrity;
+- limiting pathogen growth;
+- modulating immune responses.
+
+This functional view may help explain why apparently similar microbial communities can have different therapeutic effects.
+
+COLONIZATION RESISTANCE AND ANTIMICROBIAL RESISTANCE
+
+A major role of the healthy gut microbiome is colonization resistance: preventing pathogens or multidrug-resistant organisms from dominating the intestinal ecosystem.
+
+The review summarizes human, animal, and translational research identifying several commensal bacterial taxa associated with reduced colonization by multidrug-resistant organisms.
+
+FMT has therefore been investigated as a strategy to reduce or suppress intestinal carriage of antimicrobial-resistant organisms.
+
+The evidence is promising but still evolving. The review presents this area as an example of productive interaction between human FMT studies and mechanistic laboratory research.
+
+MICROBIAL METABOLITES
+
+Microbial metabolites may contribute substantially to FMT efficacy.
+
+In recurrent CDI, FMT can restore short-chain fatty acids and bile-acid metabolism. The review highlights valerate and restoration of bacteria containing bile salt hydrolases and other bile-metabolizing enzymes.
+
+These changes may reduce C. difficile germination, growth, and toxin production.
+
+This has led to interest in selecting donors based on functional properties such as bile-acid metabolism or metabolite production. However, metabolomic screening remains technically challenging and metabolite levels can vary with diet, sampling time, and laboratory methods.
+
+NON-BACTERIAL COMPONENTS AND THE VIROME
+
+FMT is often viewed primarily as transfer of live bacterial communities, but the review notes that other biological components may also contribute.
+
+Possible contributors include:
+
+- bacteriophages;
+- microbial metabolites;
+- soluble products;
+- non-bacterial members of the microbiome.
+
+Some studies have associated donor-derived bacteriophage patterns with successful FMT in recurrent CDI.
+
+However, the evidence is not strong enough to use virome profiling routinely for donor selection or treatment prediction.
+
+STERILE FMT AND SOLUBLE MEDIATORS
+
+Small studies have explored filtered FMT preparations in which live bacteria are removed.
+
+Early observations suggested that some clinical effects might be retained, raising interest in soluble mediators, bacteriophages, and metabolites.
+
+Later evidence has not clearly established that filtered preparations are equivalent to conventional FMT. The review therefore treats this as a mechanistic research question rather than an established alternative treatment.
+
+HOST GENETICS
+
+Host genetic variation can influence gut microbial composition.
+
+The review discusses the possibility that donor and recipient genetics may eventually contribute to donor selection or matching.
+
+Examples include associations between host genetic variants, immune pathways, bacterial taxa, disease susceptibility, and blood-group-related intestinal glycan environments.
+
+These concepts remain exploratory and are not currently part of routine clinical FMT selection.
+
+PROCEDURAL FACTORS
+
+Several procedural variables may influence FMT outcome, although evidence is frequently weak or disease-specific.
+
+Factors discussed include:
+
+- aerobic versus anaerobic processing;
+- freezing and storage;
+- lyophilization;
+- preparation time;
+- capsule design;
+- bowel preparation;
+- antibiotic pretreatment;
+- delivery route;
+- dose and dosing frequency;
+- timing of treatment;
+- single versus multiple donors.
+
+The review emphasizes that practices derived from recurrent CDI cannot automatically be assumed to be optimal for other diseases.
+
+AEROBIC VERSUS ANAEROBIC PROCESSING
+
+Because many gut microorganisms are anaerobic, anaerobic preparation could theoretically improve viability.
+
+Some experimental studies support preserving anaerobic conditions, while other work suggests that simpler processing may be sufficient.
+
+There is currently no consistent clinical signal demonstrating that anaerobic preparation improves outcomes across disease groups.
+
+ANTIBIOTIC PRETREATMENT AND BOWEL PREPARATION
+
+Antibiotics or bowel purgatives before FMT may create ecological space for donor microorganisms, reduce competing pathogens, or improve engraftment.
+
+Evidence for this concept is stronger in some animal studies than in human trials.
+
+The review notes that there is no universal clinical consensus and that the effect may depend on the indication.
+
+ROUTE OF ADMINISTRATION
+
+FMT can be delivered by several routes, including:
+
+- colonoscopy;
+- upper gastrointestinal endoscopy;
+- nasoenteral tubes;
+- retention enema;
+- oral capsules.
+
+For recurrent CDI, colonoscopic administration may have a small efficacy advantage in some analyses.
+
+However, route effects appear disease-specific. In some IBS trials, endoscopic delivery performed differently from oral capsule administration.
+
+Patient safety, acceptability, frailty, and practical considerations also influence route selection.
+
+DOSING
+
+FMT dose is difficult to define because stool weight does not directly represent biologically meaningful microbial dose.
+
+Recurrent CDI can often respond to one FMT, whereas non-CDI conditions may show a decline in microbiome or clinical effects over weeks to months.
+
+Some studies therefore use repeated or lower-dose capsule regimens.
+
+The authors suggest that microbiome therapeutics may benefit from being studied more like pharmacological products, with greater attention to formulation, pharmacodynamics, and pharmacokinetics.
+
+TIMING
+
+Timing may be critical because the recipient microbiome and inflammatory environment change during disease and treatment.
+
+For recurrent CDI, FMT is increasingly considered earlier in the disease course rather than only as a last-resort intervention.
+
+In other settings, such as inflammatory bowel disease or hematopoietic cell transplantation, optimal timing remains uncertain.
+
+For hematopoietic cell transplantation, arguments exist for microbiome restoration either before or after transplant. Pre-transplant intervention might preserve resilience before intensive antibiotics and treatment, while post-transplant intervention might restore the microbiome at its greatest point of disruption. Evidence is not yet sufficient to establish a standard strategy.
+
+SINGLE VERSUS MULTIPLE DONORS
+
+Single-donor FMT is often preferred for safety and traceability because adverse events can be linked more easily to a specific donor.
+
+Multi-donor preparations may theoretically increase microbial diversity and reduce batch-to-batch variability.
+
+Evidence for improved efficacy from pooling donors is contradictory. The review does not establish a clear advantage for either strategy across indications.
+
+SAFETY AND TRACEABILITY
+
+FMT involves transfer of a complex biological ecosystem and therefore requires careful donor screening, processing, traceability, and clinical oversight.
+
+Potential concerns include transmission of infection, antimicrobial-resistant organisms, and potentially undesirable host-associated phenotypes or biological traits.
+
+The review highlights that current donor-selection guidelines focus heavily on excluding unsafe donors rather than identifying a universally beneficial donor profile.
+
+This reflects both safety priorities and the difficulty of defining a universally healthy microbiome.
+
+FMT AS A DISCOVERY TOOL
+
+A major theme of the review is that FMT should not only be viewed as a final therapeutic product.
+
+Human FMT studies can help test whether the microbiome contributes causally to disease and identify microbial taxa, metabolites, functions, or ecological features associated with clinical response.
+
+These observations can then guide basic and translational experiments, which can in turn inform later clinical trials.
+
+This cycle may support development of more targeted and standardized microbiome therapeutics.
+
+NEXT-GENERATION MICROBIOME THERAPEUTICS
+
+The review discusses a shift from whole-ecosystem FMT toward more defined therapeutic products.
+
+Examples include:
+
+- spore-based microbiome therapeutics;
+- defined bacterial consortia;
+- live biotherapeutic products;
+- metabolite-focused strategies;
+- targeted microbiome restoration approaches.
+
+The aim is to retain beneficial mechanisms learned from FMT while improving standardization, safety, reproducibility, and mechanistic precision.
+
+KEY LIMITATIONS AND UNCERTAINTIES
+
+- The strongest FMT evidence is for recurrent CDI; evidence is weaker and more variable in most other indications.
+- FMT should not be considered a universal treatment for microbiome-associated disease.
+- Disease-associated microbiome differences do not necessarily establish a major causal role for the microbiome.
+- There is no universally accepted definition of a “healthy microbiome.”
+- Donor-selection strategies based on “superdonors” or specific taxa are not reliably validated.
+- The relationship between donor microbial engraftment and clinical success varies between studies and indications.
+- Microbial diversity can increase after FMT without guaranteeing clinical benefit.
+- Diet, host genetics, immune state, treatment exposure, and disease biology may modify outcome.
+- Evidence for ideal timing, route, preparation method, dose, and donor pooling remains incomplete or disease-specific.
+- Functional features such as metabolites, bile-acid metabolism, bacteriophages, and colonization resistance are promising but are not yet standardized for clinical donor selection.
+- Many non-CDI FMT studies are relatively small or heterogeneous.
+- Findings from recurrent CDI should not be uncritically extrapolated to other disease states.
+- Safety, infection transmission, and donor traceability remain essential considerations.
+
+CONCLUSION
+
+FMT is an established microbiome-restoration therapy for recurrent Clostridioides difficile infection and an important experimental platform for understanding how the gut microbiome contributes to human disease.
+
+Its success outside recurrent CDI is much less consistent, and substantial uncertainty remains regarding optimal donor selection, recipient matching, diet, microbiome composition and function, processing, route, dose, timing, and other procedural factors.
+
+The review argues that the most productive progress occurs when clinical outcomes and translational mechanistic research are studied together. FMT may ultimately be most valuable not as a universal microbiome therapy, but as a foundation for discovering the microbial functions and mechanisms needed to develop safer, more targeted, and more reproducible next-generation microbiome therapeutics.
+
+SOURCE NOTE
+
+This file is a condensed, curated summary of the cited review article for knowledge-retrieval development. It does not reproduce the complete article and should not be treated as medical advice, diagnostic guidance, or a treatment recommendation.

@@ -1,0 +1,396 @@
+Record ID: sibo-related-diseases-roszkowska-2024
+Title: Small Intestinal Bacterial Overgrowth (SIBO) and Twelve Groups of Related Diseases—Current State of Knowledge
+Authors: Paulina Roszkowska; Emilia Klimczak; Ewa Ostrycharz; Aleksandra Rączka; Iwona Wojciechowska-Koszko; Andrzej Dybus; Yeong-Hsiang Cheng; Yu-Hsiang Yu; Szymon Mazgaj; Beata Hukowska-Szematowicz
+Source: Biomedicines
+Year: 2024
+Volume: 12
+Article: 1030
+DOI: 10.3390/biomedicines12051030
+Article type: Review
+Text type: Curated summary prepared from the source article
+Review status: draft
+License of source article: Creative Commons Attribution 4.0 (CC BY 4.0)
+Redistribution basis for this file: Original summarized text; the source article is not reproduced verbatim.
+
+SUMMARY
+
+This comprehensive review examines small intestinal bacterial overgrowth (SIBO), its diagnosis and management, and its reported relationships with diseases across twelve groups: gastrointestinal, autoimmune, cardiovascular, metabolic, endocrine, nephrological, dermatological, neurological, developmental, mental, genetic, and gastrointestinal cancer.
+
+The review defines SIBO as an abnormal increase in bacterial number, an altered bacterial composition, or both within the small intestine. It emphasizes that diagnostic thresholds remain debated and that many reported disease associations vary in strength. Gastrointestinal disorders have the strongest evidence base, while several extraintestinal associations remain preliminary and require larger, more representative studies.
+
+METHODOLOGY
+
+The authors searched PubMed, Science Direct, Web of Science, EMBASE, and Medline for studies published in English or Polish from 1991 through 2023.
+
+Search terms included SIBO, gut microbiota, breath testing, dysbiosis, microbial ecology, and related intestinal microbiome terms.
+
+The retrieved diseases were organized into twelve groups, and the review summarized the available findings, study methods, participants, risk factors, and possible causal relationships.
+
+WHAT SIBO IS
+
+Under normal conditions, several mechanisms limit excessive microbial colonization of the small intestine, including:
+
+- gastric acidity;
+- pancreatic secretions;
+- intestinal immune defenses;
+- small-intestinal motility;
+- the ileocecal valve;
+- intestinal barrier integrity.
+
+Disruption of these protective mechanisms may increase the risk of bacterial overgrowth.
+
+The review notes that SIBO is not purely a quantitative condition. Qualitative changes in microbial composition are also important.
+
+Studies using mucosa-associated microbiome analysis have reported altered bacterial communities and lower species diversity in SIBO-positive patients compared with controls. The authors note that mucosal microbiome abnormalities may not always be detectable from fecal microbiome samples.
+
+RISK FACTORS AND MECHANISMS
+
+Important factors that may predispose to SIBO include:
+
+- impaired gastrointestinal motility;
+- delayed orocecal transit;
+- increased gastric pH;
+- prolonged proton-pump inhibitor use;
+- anatomical abnormalities;
+- gastrointestinal surgery;
+- loss or dysfunction of the ileocecal valve;
+- intestinal strictures, fistulas, blind loops, or obstruction;
+- systemic diseases that impair motility or intestinal function;
+- immune dysfunction.
+
+The review repeatedly presents impaired motility and altered intestinal anatomy as major mechanisms allowing microorganisms to persist or proliferate within the small bowel.
+
+SYMPTOMS AND CONSEQUENCES
+
+Reported gastrointestinal symptoms include:
+
+- bloating;
+- abdominal pain;
+- diarrhea;
+- constipation;
+- steatorrhea;
+- malabsorption;
+- weight loss;
+- intestinal inflammation.
+
+Potential nutritional consequences include deficiencies of vitamin B12 and other nutrients, altered absorption of fats and carbohydrates, and broader malnutrition in severe cases.
+
+The review also discusses extraintestinal complaints and associations, but emphasizes that not all such findings establish causality.
+
+DIAGNOSIS
+
+Two broad diagnostic approaches are discussed.
+
+1. Small-bowel aspirate culture
+
+Culture of jejunal or duodenal aspirates is treated as the reference or gold-standard approach.
+
+However, it has important limitations:
+
+- invasive sample collection;
+- expense;
+- need for specialized personnel;
+- risk of oral or pharyngeal contamination;
+- inability to culture every microbial species;
+- disagreement regarding the bacterial-count threshold.
+
+The review notes that thresholds around 10^3 to 10^5 CFU/mL have been used in the literature.
+
+2. Breath testing
+
+Glucose breath testing and lactulose breath testing measure hydrogen and/or methane produced after bacterial fermentation of administered carbohydrates.
+
+Breath testing is more accessible and less invasive but has variable sensitivity and specificity.
+
+The review notes that testing results are affected by preparation, intestinal transit, substrate choice, and diagnostic criteria. Therefore, no diagnostic method is completely free from limitations.
+
+MOLECULAR DIAGNOSTICS
+
+Sequencing of the 16S rRNA gene and metagenomic approaches are presented as promising ways to overcome some limitations of traditional culture and breath testing.
+
+These techniques may help identify microbial patterns, species, and mucosal dysbiosis that are difficult to capture with conventional diagnostics.
+
+However, their clinical role in routine SIBO diagnosis remains under development.
+
+TREATMENT PRINCIPLES
+
+The review describes SIBO management as ideally comprehensive and directed at the underlying cause.
+
+Broad strategies include:
+
+- correction of anatomical abnormalities where relevant;
+- reduction of medications that worsen motility or gastric acidity where clinically appropriate;
+- use of prokinetic agents in selected motility disorders;
+- antibiotic therapy;
+- nutritional correction;
+- diet-based symptom management;
+- investigation of probiotics and microbiome-directed approaches.
+
+The source discusses several antibiotics used in clinical practice and highlights rifaximin as one of the commonly studied options. It also emphasizes heterogeneity between studies and uncertainty around optimal dosing and treatment duration.
+
+SIBO may recur, particularly when underlying risk factors persist.
+
+DIET
+
+Dietary modification is discussed primarily as supportive management rather than a universal curative strategy.
+
+The review describes reducing poorly absorbed fermentable carbohydrates, including approaches related to the low-FODMAP diet, particularly where IBS-like symptoms coexist.
+
+It also highlights the importance of correcting weight loss, vitamin deficiency, and other nutritional problems.
+
+Much of the dietary evidence has been developed in IBS populations, so direct extrapolation to all SIBO patients should be made cautiously.
+
+PROBIOTICS AND OTHER MICROBIOME-DIRECTED APPROACHES
+
+The review discusses probiotics, herbal preparations, and fecal microbiota transplantation as investigated approaches.
+
+Some studies report symptom improvement, but the authors note that evidence remains incomplete and additional clinical studies are needed.
+
+These approaches should therefore be treated as areas of ongoing research rather than universal established SIBO therapies.
+
+GROUP 1: GASTROINTESTINAL DISORDERS
+
+The strongest evidence in the review concerns gastrointestinal diseases.
+
+Important associations discussed include:
+
+- irritable bowel syndrome;
+- Crohn’s disease;
+- ulcerative colitis;
+- celiac disease;
+- non-alcoholic fatty liver disease;
+- liver cirrhosis;
+- pancreatitis.
+
+IBS
+
+SIBO and IBS frequently coexist and share symptoms such as bloating, abdominal discomfort, altered bowel habits, and fermentation-related gas production.
+
+Studies reviewed report higher SIBO prevalence among people with IBS than among controls.
+
+However, diagnostic heterogeneity and overlapping mechanisms make it difficult to interpret every positive breath test as proving that SIBO caused IBS.
+
+INFLAMMATORY BOWEL DISEASE
+
+Crohn’s disease may predispose to SIBO through strictures, fistulas, intestinal surgery, impaired transit, or loss of the ileocecal valve.
+
+SIBO may worsen gastrointestinal symptoms and complicate assessment of disease activity.
+
+Ulcerative colitis has also been associated with bacterial overgrowth, inflammation, endotoxin-related signaling, and altered intestinal barrier function.
+
+CELIAC DISEASE
+
+Some patients with persistent gastrointestinal symptoms despite a gluten-free diet have been investigated for SIBO.
+
+The review notes conflicting findings: some studies support an association, while others report lower prevalence or limited response to antibiotic therapy.
+
+The relationship therefore remains less certain than for several other gastrointestinal disorders.
+
+NAFLD AND THE GUT–LIVER AXIS
+
+The review discusses frequent co-occurrence of SIBO and non-alcoholic fatty liver disease.
+
+Potential mechanisms include:
+
+- altered intestinal permeability;
+- microbial products entering the circulation;
+- malabsorption;
+- bile-acid changes;
+- inflammatory signaling.
+
+Several studies report increased SIBO prevalence in NAFLD, including associations with fibrosis and steatosis.
+
+However, other studies have not supported every proposed mechanism. For example, endotoxin findings have not been consistent.
+
+LIVER CIRRHOSIS
+
+SIBO is frequently reported in cirrhosis.
+
+Potential contributing mechanisms include impaired motility, delayed transit, immune dysfunction, altered bile metabolism, and accompanying metabolic disease.
+
+The review also discusses associations between SIBO and hepatic encephalopathy.
+
+PANCREATITIS
+
+Both chronic and acute pancreatitis have been associated with SIBO in some studies.
+
+SIBO may complicate persistent steatorrhea and malabsorption in chronic pancreatitis.
+
+Evidence remains heterogeneous, and some available studies involve relatively small cohorts.
+
+GROUP 2: AUTOIMMUNE DISEASE
+
+Systemic sclerosis has one of the strongest extraintestinal associations described.
+
+Gastrointestinal dysmotility in systemic sclerosis can promote bacterial overgrowth.
+
+The review reports substantially higher SIBO prevalence in systemic-sclerosis populations than in controls and discusses improvement of gastrointestinal symptoms after treatment in some studies.
+
+GROUP 3: CARDIOVASCULAR DISEASE
+
+Reported associations include:
+
+- heart failure;
+- deep-vein thrombosis;
+- coronary artery disease;
+- subclinical atherosclerosis.
+
+The review indicates that evidence is developing but remains incomplete for several of these relationships.
+
+Possible pathways include inflammation, altered microbial metabolites, nutritional changes, and vitamin metabolism.
+
+The authors call for continued investigation rather than treating SIBO as a confirmed causal cardiovascular risk factor.
+
+GROUP 4: METABOLIC DISEASE
+
+The review discusses:
+
+- diabetes;
+- hyperlipidemia;
+- obesity.
+
+Diabetes may predispose to SIBO through impaired gastrointestinal motility and autonomic dysfunction.
+
+SIBO may in turn complicate glucose control in some patients.
+
+High rates of bacterial overgrowth have also been reported in some obesity and hyperlipidemia cohorts, but mechanisms and directionality remain uncertain.
+
+GROUP 5: ENDOCRINE DISORDERS
+
+Thyroid disease is the principal endocrine condition discussed.
+
+Hypothyroidism can reduce intestinal motility and may predispose to SIBO.
+
+Studies reviewed report associations between hypothyroidism, levothyroxine use, intestinal clearance impairment, and bacterial overgrowth.
+
+The review does not establish a simple direct causal pathway and indicates that the mechanisms remain incompletely explained.
+
+GROUP 6: NEPHROLOGICAL DISORDERS
+
+The review discusses chronic and acute kidney disorders.
+
+Evidence for chronic kidney disease and intestinal dysbiosis is developing, but the authors state that comprehensive evidence connecting SIBO to kidney disease remains limited.
+
+The relationship with acute kidney injury particularly requires further study.
+
+GROUP 7: DERMATOLOGICAL DISEASES
+
+Acne rosacea and psoriasis are discussed.
+
+The review cites studies reporting high SIBO prevalence in rosacea and improvement of skin lesions after SIBO eradication in some cohorts.
+
+For psoriasis, findings are inconsistent, and the authors call for further research.
+
+GROUP 8: NEUROLOGICAL DISEASES
+
+The review discusses:
+
+- Alzheimer’s disease;
+- Parkinson’s disease;
+- multiple sclerosis.
+
+Studies have reported substantial SIBO prevalence in some Alzheimer’s and Parkinson’s cohorts.
+
+In Parkinson’s disease, proposed implications include gastrointestinal symptoms, intestinal inflammation, altered barrier function, and effects on levodopa absorption.
+
+However, the review acknowledges that causal relationships remain difficult to establish, especially for neurological disease progression.
+
+Evidence for multiple sclerosis is much more limited and requires broader study.
+
+GROUP 9: DEVELOPMENTAL DISORDERS
+
+Autism spectrum disorder is the principal condition discussed.
+
+Some studies report altered intestinal microbial composition and increased SIBO prevalence in children with autism, with associations between SIBO and gastrointestinal or behavioral symptom severity.
+
+The available evidence is associative and should not be interpreted as proving that SIBO causes autism.
+
+GROUP 10: MENTAL DISORDERS
+
+The review discusses depression, anxiety, and stress.
+
+Potential mechanisms include:
+
+- altered gut microbial ecology;
+- inflammation;
+- tryptophan metabolism;
+- gut–brain signaling.
+
+Some studies report mood improvement after SIBO-directed or probiotic interventions.
+
+However, these findings do not establish SIBO as a primary cause of psychiatric illness and require further controlled research.
+
+GROUP 11: GENETIC DISEASES
+
+Cystic fibrosis and familial Mediterranean fever are discussed.
+
+Cystic fibrosis can predispose to SIBO through impaired intestinal motility and altered intestinal secretions.
+
+Evidence concerning familial Mediterranean fever is more limited, and the review explicitly calls for further research.
+
+GROUP 12: GASTROINTESTINAL CANCER
+
+The review describes reported associations between SIBO and several gastrointestinal cancers, including:
+
+- pancreatic cancer;
+- cholangiocarcinoma;
+- gastric cancer;
+- colorectal cancer;
+- esophagogastric cancer;
+- hepatocellular carcinoma.
+
+Post-operative anatomical and motility changes may increase SIBO risk in some gastrointestinal cancer patients.
+
+The review also discusses inflammatory receptor signaling such as TLR2 and TLR4 in selected cancer populations.
+
+These findings should be considered associative or mechanistically suggestive rather than proof that SIBO independently causes gastrointestinal cancer.
+
+KEY CROSS-DISEASE THEMES
+
+Across the twelve disease groups, several recurring mechanisms appear:
+
+1. Impaired motility
+Diseases or treatments that slow intestinal transit can predispose to bacterial overgrowth.
+
+2. Structural change
+Surgery, strictures, fistulas, and altered anatomy can disturb normal microbial control.
+
+3. Barrier dysfunction
+Increased permeability may increase exposure to microbial products and inflammatory signaling.
+
+4. Immune dysregulation
+Changes in immune activity can influence microbial composition, while microbial products may contribute to inflammation.
+
+5. Malabsorption
+SIBO may disturb nutrient, vitamin, fat, carbohydrate, bile-acid, and medication absorption.
+
+6. Bidirectionality
+Underlying disease may cause SIBO, SIBO may worsen disease-related symptoms, or both may arise from shared physiological abnormalities.
+
+KEY LIMITATIONS AND UNCERTAINTIES
+
+- Diagnostic definitions and bacterial-count thresholds for SIBO remain inconsistent.
+- Jejunal aspirate culture is invasive and susceptible to contamination and sampling limitations.
+- Breath tests have variable sensitivity and specificity.
+- Many disease associations are based on heterogeneous diagnostic methods.
+- Cohort size and demographic representation vary considerably between studies.
+- Several extraintestinal disease associations rely on small or geographically restricted populations.
+- Associations do not necessarily establish that SIBO causes the associated disease.
+- Underlying diseases can themselves alter motility, anatomy, immunity, diet, medication use, and barrier function and thereby cause SIBO.
+- Some treatment evidence is derived from small or uncontrolled studies.
+- Molecular and metagenomic methods are promising but not yet standardized for routine SIBO diagnosis.
+- The evidence base is strongest for gastrointestinal disorders and weaker for several other disease groups.
+
+CONCLUSION
+
+The review presents SIBO as a clinically relevant form of small-intestinal microbiome disturbance that can arise when normal mechanisms controlling bacterial colonization are impaired.
+
+The strongest evidence connects SIBO with gastrointestinal diseases, including IBS, Crohn’s disease, liver cirrhosis, NAFLD, and pancreatitis. Strong associations are also reported in selected conditions such as systemic sclerosis, while evidence for many cardiovascular, renal, dermatological, neurological, developmental, psychiatric, genetic, and cancer relationships remains less mature.
+
+An important theme is that directionality differs by disease. In some conditions the underlying disease predisposes to SIBO; in others bacterial overgrowth may worsen symptoms or complicate treatment; and in many cases both processes may occur together.
+
+Improved diagnostic methods, including molecular and metagenomic approaches, more consistent definitions, and larger representative cohorts are needed to clarify the causal and clinical significance of SIBO across these disease groups.
+
+SOURCE NOTE
+
+This file is a condensed, curated summary of the cited review article for knowledge-retrieval development. It does not reproduce the complete article and should not be treated as medical advice, diagnostic guidance, or a treatment recommendation.

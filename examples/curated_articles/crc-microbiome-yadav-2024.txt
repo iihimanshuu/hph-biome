@@ -1,0 +1,118 @@
+Record ID: crc-microbiome-yadav-2024
+Title: Gut Microbiome–Colorectal Cancer Relationship
+Authors: Devvrat Yadav; Chiranjeevi Sainatham; Evgenii Filippov; Sai Gautham Kanagala; Syed Murtaza Ishaq; Thejus Jayakrishnan
+Source: Microorganisms
+Year: 2024
+Volume: 12
+Article: 484
+DOI: 10.3390/microorganisms12030484
+Article type: Review
+Text type: Curated summary prepared from the source article
+Review status: draft
+License of source article: Creative Commons Attribution 4.0 (CC BY 4.0)
+Redistribution basis for this file: Original summarized text; the source article is not reproduced verbatim.
+
+SUMMARY
+
+This review examines the relationship between the gut microbiome and colorectal cancer (CRC), with emphasis on how microbial composition may influence tumor development, progression, treatment response, and emerging microbiome-directed interventions. The review presents the microbiome–CRC relationship as complex and bidirectional rather than as a simple single-cause pathway.
+
+PROTECTIVE MICROBIOME FUNCTIONS
+
+The review describes several mechanisms through which a healthy gut microbiome may support colorectal homeostasis. Bifidobacterium and Lactobacillus species are discussed as potentially protective through effects on cellular proliferation and apoptosis, immune regulation, toxin neutralization, and intestinal barrier maintenance.
+
+Fiber-fermenting organisms such as Ruminococcus, Clostridium, Eubacterium, and Faecalibacterium can produce short-chain fatty acids, including butyrate. These metabolites are described as influencing immune regulation and inflammatory signaling. Butyrate is also discussed in relation to histone deacetylase inhibition and expression of tumor-suppressive pathways.
+
+Some probiotic-associated organisms are reported to support epithelial barrier proteins such as MUC2, ZO-1, occludin, and claudins. Much of this evidence comes from experimental or animal models, so these observations should not be interpreted as established clinical preventive treatments.
+
+MICROBIAL PATTERNS ASSOCIATED WITH COLORECTAL CANCER
+
+The review discusses several organisms that have been associated with CRC or colorectal adenomas.
+
+Streptococcus bovis / Streptococcus gallolyticus:
+Associations with colorectal tumors have been reported, and inflammatory pathways involving IL-1, COX-2, and IL-8 are discussed as possible mechanisms.
+
+Fusobacterium nucleatum:
+This organism is one of the most extensively discussed CRC-associated bacteria in the review. Its FadA adhesin can interact with E-cadherin and activate beta-catenin signaling. Fap2 is discussed in relation to tumor colonization. F. nucleatum is also associated with inflammatory signaling, suppression of antitumor immune responses, possible chemoresistance, and potential diagnostic or prognostic value.
+
+Enterococcus faecalis:
+The review describes production of extracellular superoxide and hydroxyl radicals that may damage DNA and contribute to chromosomal instability. Increased abundance has been reported in some CRC populations.
+
+Other organisms and microbial groups discussed include Anaeroplasma, Flavobacteria, Ruminococcaceae, Acidovorax, Eubacterium, Bifidobacterium, Akkermansia, Prevotella, Parvimonas, Peptostreptococcus, Bacteroides fragilis, and others. For several taxa, findings are inconsistent across studies, populations, disease stages, or experimental models.
+
+The review therefore does not support treating the presence or absence of a single bacterial taxon as a universal CRC marker.
+
+MODELS OF MICROBIOME-RELATED CARCINOGENESIS
+
+Two conceptual models are discussed.
+
+Alpha-bug model:
+Specific bacteria with virulence factors may initiate carcinogenic processes while also altering the surrounding microbial community. Enterotoxigenic Bacteroides fragilis is a major example used to describe this model.
+
+Driver–passenger model:
+Some bacteria may contribute to the initiation of tumorigenesis ("drivers"), while changes in the tumor microenvironment later favor other organisms ("passengers") that may contribute to progression. The review notes that strict classification of organisms as drivers or passengers remains difficult, and some organisms may show characteristics of both.
+
+MAJOR MECHANISTIC PATHWAYS
+
+The review groups microbiome-related CRC mechanisms into three major categories.
+
+1. Chronic inflammation
+
+Microbial products and organisms can activate inflammatory pathways such as STAT3, NF-kB, Th17/IL-17 signaling, and cytokine networks involving IL-1, IL-6, IL-8, and TNF. Microbial disruption of the intestinal barrier may increase exposure of immune cells to bacterial products, intensifying inflammation. Persistent inflammation can increase reactive oxygen species and DNA damage.
+
+2. Metabolism of dietary components
+
+Microbial fermentation of proteins and amino acids can produce metabolites including N-nitroso compounds, polyamines, hydrogen sulfide, and ammonia. These metabolites may promote inflammation or DNA damage. Gut bacteria also convert primary bile acids into secondary bile acids, which are discussed as potential contributors to oxidative and nitrosative DNA damage.
+
+3. Genotoxin production
+
+Some bacteria produce molecules capable of damaging DNA or disturbing cell-cycle and tumor-suppressor pathways. Examples discussed include Bacteroides fragilis toxin, reactive oxygen species associated with B. fragilis and Enterococcus faecalis, and toxins produced by pks-positive Escherichia coli, including colibactin and other cyclomodulins. Enteropathogenic E. coli effectors are also discussed in relation to epithelial integrity and DNA-repair mechanisms.
+
+MICROBIOME AND CANCER THERAPY
+
+The review describes a bidirectional relationship between antineoplastic therapy and the microbiome: cancer treatments can alter gut microbial composition, while the microbiome may influence treatment efficacy and toxicity.
+
+5-Fluorouracil:
+Changes in microbial composition have been reported during treatment. Experimental studies cited by the review suggest that selected bacterial products or strains may influence chemosensitivity, but this evidence is not sufficient to support routine clinical microbiome manipulation.
+
+Oxaliplatin:
+Experimental evidence indicates that commensal microbiota may contribute to antitumor immune responses and treatment-related reactive oxygen species. Antibiotic-treated animal models showed reduced responses in some experiments, suggesting that microbiome disruption may alter treatment effects.
+
+Irinotecan:
+Bacterial beta-glucuronidase can reactivate the irinotecan metabolite SN-38 in the intestine, contributing to gastrointestinal toxicity such as diarrhea. Enzyme inhibition has been investigated as a way to reduce toxicity, but reported results are mixed.
+
+Immunotherapy:
+Experimental studies suggest that gut microbiome composition can influence immune-checkpoint inhibitor activity and toxicity. Much of the evidence discussed comes from animal studies or from cancers other than CRC, so direct clinical translation to CRC remains uncertain.
+
+FECAL MICROBIOTA TRANSPLANTATION
+
+The review presents fecal microbiota transplantation (FMT) as an emerging area of research rather than an established CRC treatment.
+
+Mouse studies reviewed in the article suggest that transfer of microbiota from healthier donors can alter microbial diversity, inflammatory signaling, dysplasia, tumor burden, intestinal barrier markers, and responses to immunotherapy. Other experiments using microbiota from CRC patients have produced more pro-inflammatory or tumor-promoting phenotypes in mice.
+
+However, the review explicitly emphasizes that comparable robust human evidence is lacking. FMT for CRC and for modification of cancer-treatment response remains investigational.
+
+BIOMARKER POTENTIAL
+
+Multiple studies summarized in the review report differences in microbial abundance between healthy controls, adenoma patients, and CRC patients. Fusobacterium nucleatum and several other taxa have been investigated for early detection, prognosis, treatment-response prediction, and microbiome-derived signatures.
+
+The review also notes substantial heterogeneity across studies, including differences by population, tumor stage, anatomical location, and age of onset. Microbial signatures should therefore be considered research candidates rather than validated standalone diagnostic tests.
+
+KEY LIMITATIONS AND UNCERTAINTIES
+
+- Much of the mechanistic and interventional evidence summarized in the review comes from cell culture or animal models.
+- Associations between bacterial abundance and CRC do not by themselves establish causation.
+- Findings for several microbial taxa are conflicting between studies.
+- The microbiome varies across populations, disease stages, tumor locations, diet, medications, and other host factors.
+- Evidence connecting the microbiome to chemotherapy and immunotherapy response is still developing.
+- FMT findings in CRC are promising in experimental models but robust human studies are lacking.
+- The review describes the microbiome–oncotherapy relationship as bidirectional and cautions against reducing it to a simple cause-and-effect model.
+
+CONCLUSION
+
+The review supports a substantial association between gut microbial composition and colorectal cancer biology. Proposed mechanisms include chronic inflammation, microbial metabolism of dietary components, genotoxin production, immune modulation, and disruption of epithelial barrier function. The microbiome may also interact with chemotherapy and immunotherapy, creating potential opportunities for biomarkers and microbiome-directed interventions.
+
+At the same time, the available evidence is heterogeneous and frequently experimental. FMT and other microbiome-modifying strategies remain investigational in CRC, and stronger human studies are needed before these approaches can be treated as established clinical interventions.
+
+SOURCE NOTE
+
+This file is a condensed, curated summary of the cited review article for knowledge-retrieval development. It does not reproduce the complete article and should not be treated as medical advice, diagnostic guidance, or a treatment recommendation.

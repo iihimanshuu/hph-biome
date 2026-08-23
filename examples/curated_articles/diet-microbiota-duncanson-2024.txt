@@ -1,0 +1,378 @@
+Record ID: diet-microbiota-duncanson-2024
+Title: Diet-microbiota associations in gastrointestinal research: a systematic review
+Authors: Kerith Duncanson; Georgina Williams; Emily C. Hoedt; Clare E. Collins; Simon Keely; Nicholas J. Talley
+Source: Gut Microbes
+Year: 2024
+Volume: 16
+Issue: 1
+Article: 2350785
+DOI: 10.1080/19490976.2024.2350785
+Article type: Systematic Review
+Text type: Curated summary prepared from the source article
+Review status: draft
+License of source article: Creative Commons Attribution 4.0 (CC BY 4.0)
+Redistribution basis for this file: Original summarized text; the source article is not reproduced verbatim.
+
+SUMMARY
+
+This systematic review examines relationships between human diet and gastrointestinal microbiota and, importantly, the limitations of current methods used to measure those relationships. The review synthesizes evidence from 38 systematic reviews and 106 primary studies that reported diet-microbiota associations in humans or human-derived laboratory models.
+
+The authors organize dietary exposures into major categories including dietary patterns, carbohydrates and fiber, protein and amino acids, fat, micronutrients, bioactive compounds such as polyphenols, food additives, and individual foods.
+
+A central conclusion is that diet clearly influences gut microbial composition and function, but current dietary assessment methods are often designed around human digestion rather than microbial metabolism. As a result, many food components that are highly relevant to intestinal microbes are poorly measured or not represented in standard food-composition databases.
+
+The review therefore emphasizes both biological findings and a methodological problem: better microbiota-specific nutrition research will require more precise dietary measurement, better alignment between dietary assessment and microbiome sampling, and integration of dietary, microbial, host, and metabolomic data.
+
+SCOPE AND METHODS
+
+The review used a systematic literature search and narrative synthesis.
+
+The included evidence covered 38 systematic reviews and 106 primary studies addressing human diet-microbiota associations or laboratory studies using human-derived samples or models.
+
+Dietary factors were grouped into:
+
+- dietary patterns;
+- carbohydrates and fibers;
+- protein and amino acids;
+- dietary fat;
+- micronutrients;
+- bioactive food compounds;
+- food additives;
+- individual foods.
+
+The authors also examined the dietary assessment methods used in these studies and whether the foods or nutrients being measured were actually accessible to microbes in different regions of the gastrointestinal tract.
+
+DIETARY PATTERNS
+
+The review summarizes studies comparing plant-based, vegetarian, vegan, Mediterranean-style, healthy, Western, animal-based, and less-healthy dietary patterns.
+
+Plant-based and Mediterranean-style patterns were generally associated in the reviewed literature with differences in microbial abundance and diversity that included taxa such as Prevotella, Roseburia, Faecalibacterium prausnitzii, Bifidobacteria, and others.
+
+Western or animal-based patterns were associated in some studies with different microbial profiles, including increases in taxa such as Bacteroides, Clostridium, Alistipes, and Bilophila wadsworthia.
+
+However, the authors emphasize that dietary-pattern definitions varied considerably between studies. Some studies used validated tools, while others used study-specific or post-hoc categories such as “healthy” or “unhealthy.”
+
+This heterogeneity makes direct comparison difficult and limits strong causal interpretation.
+
+DIETARY FIBER
+
+Fiber is one of the most consistently discussed diet-microbiota relationships in the review.
+
+Higher fiber intake was generally associated with:
+
+- increased microbial diversity;
+- increased abundance of selected commensal organisms;
+- increased microbial fermentation;
+- changes in short-chain fatty acid production.
+
+The review notes that these effects vary by fiber type, food source, dose, duration, and the baseline microbiome of the individual.
+
+Resistant starch is used as an example of this variability. Some studies report increases in organisms such as Ruminococcus or Bifidobacteria after resistant-starch intake, while microbial response may depend strongly on whether specific starch-degrading organisms were already present.
+
+The authors therefore caution against treating all fiber as biologically equivalent.
+
+PREBIOTIC FIBERS
+
+Prebiotic fibers, whether provided naturally in foods or through supplementation, were generally associated with microbial changes such as:
+
+- increased microbial abundance or diversity;
+- increased Bifidobacterium;
+- increased Lactobacillus;
+- increased Ruminococcaceae;
+- increased Faecalibacterium prausnitzii;
+- increased fecal butyrate in some studies.
+
+Results differ across specific fibers and populations.
+
+The review highlights that prebiotic effects should ideally be interpreted in relation to the whole diet rather than as isolated nutrient effects only.
+
+FODMAPS
+
+The review discusses fermentable oligosaccharides, disaccharides, monosaccharides, and polyols (FODMAPs) because they are accessible to intestinal microbes and are clinically relevant in gastrointestinal research.
+
+Higher FODMAP exposure can increase bacterial fermentation and influence microbial abundance and diversity.
+
+Low-FODMAP diets can also alter the microbiota. A systematic review and meta-analysis cited by the article found that reduced Actinobacteria abundance was among the more consistent findings, while most other bacterial and short-chain-fatty-acid results varied across studies.
+
+The review therefore treats microbiome effects of FODMAP manipulation as complex rather than uniformly beneficial or harmful.
+
+PROTEIN AND AMINO ACIDS
+
+The review identifies multiple associations between dietary protein, peptides, amino acids, and gut microbes.
+
+Higher total protein intake was often associated with less favorable bacterial or metabolite profiles in the reviewed literature, although the authors emphasize that it is difficult to separate the effect of protein from changes in total energy, fat, carbohydrate, and fiber.
+
+Microbial protein fermentation can produce metabolites including:
+
+- ammonia;
+- amines;
+- phenols;
+- indoles;
+- hydrogen sulfide.
+
+However, dietary intake of individual amino acids is not routinely measured in standard nutrition assessment, making protein-microbiota relationships difficult to characterize accurately.
+
+Gluten is discussed as another example where microbiota effects are hard to isolate because studies include very different populations, including people with celiac disease, IBS, non-celiac gluten sensitivity, and healthy controls.
+
+DIETARY FAT
+
+The review reports that high total fat and saturated-fat intake were generally associated with reduced microbial richness or diversity in several studies.
+
+High-fat intake was also associated in portions of the literature with changes in Bacteroidetes, Actinobacteria, Alistipes, Bifidobacteria, butyrate, and total short-chain fatty acids.
+
+However, fat-microbiota relationships are especially difficult to interpret because changing dietary fat also changes:
+
+- total energy intake;
+- macronutrient proportions;
+- bile-acid production;
+- the composition of the food matrix.
+
+Unsaturated fats generally appeared less detrimental than saturated fats in the reviewed evidence, but results were not sufficiently consistent to support a simple universal rule.
+
+MICRONUTRIENTS
+
+The review discusses associations between gut microbes and micronutrients including vitamins B6, B12, D, iron, calcium, phosphorus, and others.
+
+These relationships can be bidirectional:
+
+- some gut microbes depend on vitamins or minerals for metabolism;
+- some microbes contribute to vitamin production;
+- microbial metabolites can influence mineral absorption.
+
+Vitamin B12 is highlighted in relation to microbial diversity, functional capacity, and short-chain fatty acid production.
+
+The article emphasizes that micronutrient intake measured from diet does not necessarily represent the amount available to microbes or the host because absorption, microbial synthesis, and host stores all affect bioavailability.
+
+POLYPHENOLS AND OTHER BIOACTIVE COMPOUNDS
+
+Polyphenols are one of the most frequently studied classes of bioactive food compounds.
+
+Across reviewed studies, polyphenol intake was associated with changes in organisms including Bifidobacteria, Lactobacillus, Ruminococcaceae, Roseburia, Prevotella, Akkermansia, and others.
+
+Some polyphenols may support butyrate-producing organisms or inhibit selected potentially pathogenic organisms.
+
+However, effects vary according to compound structure, food matrix, dose, microbial composition, and study design.
+
+The authors emphasize that bioactive compounds such as polyphenols are often poorly represented in standard food-composition databases even though they may be highly relevant to microbial metabolism.
+
+FOOD ADDITIVES
+
+Food additives examined in the reviewed literature included:
+
+- emulsifiers;
+- thickeners;
+- stabilizers;
+- preservatives;
+- flavorings;
+- sweeteners;
+- food colorings.
+
+Evidence was mixed and often limited by the heavy use of animal and in vitro studies.
+
+Carboxymethylcellulose and polysorbate-80 were associated with dysbiosis in some reviews incorporating preclinical and human evidence, but results from human studies were inconsistent.
+
+Maltodextrin was also associated with microbiota changes in a substantial portion of studies reviewed.
+
+The authors note that some substances commonly used as control or placebo ingredients in microbiome research may not be biologically inert.
+
+Evidence for sweeteners, colorants, preservatives, and other additives varies greatly by compound and study design.
+
+Therefore, the review does not support broad conclusions that all food additives produce the same microbiome effects.
+
+INDIVIDUAL FOODS
+
+Studies examining individual foods or beverages included:
+
+- nuts;
+- fermented foods;
+- yogurt and buttermilk;
+- coffee;
+- alcoholic and non-alcoholic beverages.
+
+Many of these foods were investigated for prebiotic or probiotic-like effects.
+
+Fermented-food consumption was associated in some human studies with differences in microbial diversity and metabolomic profiles.
+
+One intervention cited in the review reported increased microbiota diversity and decreased inflammatory markers with a fermented-food-rich diet.
+
+However, individual-food effects are difficult to separate from the combined contribution of fiber, fat, phytochemicals, fermentation products, and the rest of the diet.
+
+MICROBIAL ACCESSIBILITY OF FOOD COMPONENTS
+
+A major conceptual contribution of the review is the distinction between what humans eat, what humans absorb, and what intestinal microbes can actually access.
+
+The authors classify dietary components into four broad groups:
+
+1. Degradable and routinely assessable
+
+These are nutrients measured in standard food-composition systems that can also reach intestinal microbes.
+
+2. Digestible and routinely assessable
+
+These are measured in standard dietary analysis but are largely absorbed by the human host before reaching the lower gut.
+
+3. Degradable but individually assessed
+
+These may be important to microbial metabolism but are not well captured as part of whole-diet assessment. Examples include specific peptides and amino acids.
+
+4. Potentially microbiota-relevant but poorly assessed
+
+These include various bioactive compounds, food additives, and specific food components that are often missing from standard databases or studied mainly in preclinical research.
+
+This framework explains why a nutrient may appear in a dietary dataset yet be biologically irrelevant to colonic microbes, while another important microbial substrate may not appear in the dataset at all.
+
+The figure on page 10 of the paper visually illustrates this issue by mapping nutrient accessibility to different regions of the gastrointestinal tract and showing which food components are routinely assessed versus poorly assessed.
+
+GASTROINTESTINAL LOCATION MATTERS
+
+Microbial communities differ between the mouth, upper gastrointestinal tract, small intestine, colonic lumen, and mucosal surfaces.
+
+The review emphasizes that most diet-microbiota research relies on stool samples.
+
+Stool predominantly reflects luminal colonic microbiota and may not accurately represent microbial populations or metabolism in the upper GI tract or mucosal compartments.
+
+This creates an important limitation when researchers correlate nutrients absorbed in the small intestine with microorganisms measured only in stool.
+
+TIMING OF DIETARY ASSESSMENT AND MICROBIOME SAMPLING
+
+Microbial responses to food can occur over different time scales.
+
+The review emphasizes that the timing of dietary assessment should match the timing of microbiome sampling.
+
+Some longitudinal evidence suggests that microbiota composition can align more strongly with dietary history across multiple days than with a single dietary measurement.
+
+The authors recommend collecting baseline dietary and microbiota data and using repeated or longitudinal measurements where appropriate.
+
+INTERINDIVIDUAL VARIABILITY
+
+Diet-microbiota responses are highly individualized.
+
+Differences may reflect:
+
+- baseline microbial composition;
+- habitual diet;
+- host genetics;
+- gene expression;
+- metabolic phenotype;
+- medication exposure;
+- gastrointestinal disease state;
+- food matrix and preparation;
+- microbial niche location.
+
+The presence or absence of specific organisms can determine whether a dietary substrate is efficiently degraded.
+
+This variability is a major reason why findings from one dietary intervention cannot always be generalized to every person.
+
+DIETARY ASSESSMENT LIMITATIONS
+
+The review argues that conventional dietary assessment tools are not designed specifically for microbiome research.
+
+Current approaches often quantify:
+
+- total carbohydrate;
+- total protein;
+- total fat;
+- total fiber;
+- vitamins and minerals.
+
+But they may fail to quantify:
+
+- specific resistant starches;
+- particular fermentable fibers;
+- individual amino acids and peptides;
+- microbial substrates;
+- food additives;
+- phytochemicals;
+- fermentation-related compounds;
+- food-matrix effects.
+
+As a result, microbiome researchers may be correlating highly detailed sequencing data with comparatively coarse dietary data.
+
+STUDY HETEROGENEITY
+
+Meaningful synthesis is limited by differences in:
+
+- dietary assessment methods;
+- food classification;
+- microbiota sequencing platforms;
+- stool versus mucosal sampling;
+- study duration;
+- study populations;
+- baseline microbial composition;
+- disease state;
+- outcome measures;
+- analytical methods.
+
+The review also notes that studies and reviews do not always clearly distinguish human findings from animal evidence.
+
+This limits comparability and can lead to overinterpretation.
+
+ASSOCIATION VERSUS CAUSATION
+
+The review repeatedly emphasizes the need to distinguish association from causation.
+
+A food or nutrient correlated with a microbial taxon does not necessarily directly cause that microbial change.
+
+Observed relationships may be influenced by:
+
+- other foods consumed at the same time;
+- changes in energy intake;
+- macronutrient substitution;
+- medications;
+- host metabolism;
+- bile acids;
+- baseline microbiota;
+- disease state;
+- lifestyle.
+
+Future research should therefore use better-controlled designs and integrate dietary, microbiome, metabolomic, phenotypic, and genotypic information.
+
+RECOMMENDATIONS FOR FUTURE RESEARCH
+
+The authors make several methodological recommendations.
+
+Important priorities include:
+
+- use more specific and validated dietary assessment methods;
+- align dietary assessment with microbiome sampling strategy;
+- collect longitudinal diet and microbiota data;
+- improve food-composition databases with microbiota-relevant compounds;
+- improve measurement of amino acids, peptides, resistant starch, fiber types, FODMAPs, and food additives;
+- distinguish human findings from animal studies;
+- distinguish healthy populations from disease populations;
+- integrate metabolomic, phenotypic, and genotypic data;
+- use existing dietary datasets for secondary microbiome-focused analysis where possible;
+- improve standardization and consensus across diet-microbiome studies.
+
+KEY LIMITATIONS AND UNCERTAINTIES
+
+- The included studies were highly heterogeneous.
+- Dietary-pattern definitions were inconsistent.
+- Microbiome sampling methods differed between studies.
+- The authors could not consistently determine whether 16S sequencing or metagenomic shotgun sequencing was used because this was not always reported.
+- Most available microbiota data came from stool and therefore mainly represented luminal colonic microbes.
+- Upper-GI and mucosal microbiota were underrepresented.
+- Human and animal evidence were not always clearly separated in prior reviews.
+- Dietary assessment methods often lacked microbiota-specific detail.
+- Associations between foods, nutrients, and microbes do not establish direct causation.
+- Baseline microbiota and host characteristics can strongly modify dietary response.
+- Food additives and several bioactive compounds remain poorly characterized in humans.
+- Many microbiota-relevant food components are absent from standard food-composition databases.
+- Results for particular taxa frequently vary between studies.
+- Findings should not be interpreted as a universal personalized-diet prescription.
+
+CONCLUSION
+
+The systematic review supports a substantial relationship between dietary intake and gastrointestinal microbiota, but it argues that current research methods are not yet sufficiently precise to characterize these relationships reliably enough for routine microbiome-specific nutrition therapy.
+
+Dietary fiber provides one of the clearest examples of a reproducible diet-microbiota relationship, while findings for dietary patterns, protein, fat, micronutrients, polyphenols, additives, and individual foods are more context dependent.
+
+The central methodological challenge is that modern microbiome sequencing can generate highly detailed microbial data while dietary assessment often remains comparatively coarse and focused on human rather than microbial digestion.
+
+The authors conclude that future progress requires expansion of food-composition databases to include microbiota-relevant compounds, standardized and longitudinal microbiome sampling, improved dietary assessment, and integration with metabolomic and host data.
+
+These improvements are presented as necessary steps before microbiome-specific or personalized nutrition approaches can be translated reliably into clinical practice.
+
+SOURCE NOTE
+
+This file is a condensed, curated summary of the cited systematic review for knowledge-retrieval development. It does not reproduce the complete article and should not be treated as medical advice, diagnostic guidance, or a treatment recommendation.

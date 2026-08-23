@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "references": [
+    {
+      "title": "Gut Microbiome–Colorectal Cancer Relationship",
+      "authors": [
+        "Devvrat Yadav",
+        "Chiranjeevi Sainatham",
+        "Evgenii Filippov",
+        "Sai Gautham Kanagala",
+        "Syed Murtaza Ishaq",
+        "Thejus Jayakrishnan"
+      ],
+      "source": "Microorganisms",
+      "identifier": "10.3390/microorganisms12030484",
+      "canonical_url": "https://doi.org/10.3390/microorganisms12030484"
+    },
+    {
+      "title": "Diet-microbiota associations in gastrointestinal research: a systematic review",
+      "authors": [
+        "Kerith Duncanson",
+        "Georgina Williams",
+        "Emily C. Hoedt",
+        "Clare E. Collins",
+        "Simon Keely",
+        "Nicholas J. Talley"
+      ],
+      "source": "Gut Microbes",
+      "identifier": "10.1080/19490976.2024.2350785",
+      "canonical_url": "https://doi.org/10.1080/19490976.2024.2350785"
+    },
+    {
+      "title": "Faecal (or intestinal) microbiota transplant: a tool for repairing the gut microbiome",
+      "authors": [
+        "Rohma Ghani",
+        "Despoina Chrysostomou",
+        "Lauren A. Roberts",
+        "Madhumitha Pandiaraja",
+        "Julian R. Marchesi",
+        "Benjamin H. Mullish"
+      ],
+      "source": "Gut Microbes",
+      "identifier": "10.1080/19490976.2024.2423026",
+      "canonical_url": "https://doi.org/10.1080/19490976.2024.2423026"
+    },
+    {
+      "title": "Intestinal Barrier Impairment, Preservation, and Repair: An Update",
+      "authors": [
+        "Ayah Matar",
+        "John A. Damianos",
+        "Kara J. Jencks",
+        "Michael Camilleri"
+      ],
+      "source": "Nutrients",
+      "identifier": "10.3390/nu16203494",
+      "canonical_url": "https://doi.org/10.3390/nu16203494"
+    },
+    {
+      "title": "Importance of good hosting: reviewing the bi-directionality of the microbiome-gut-brain-axis",
+      "authors": [
+        "Carolina F. F. A. Costa",
+        "Joana Ferreira-Gomes",
+        "Fernando Barbosa",
+        "Benedita Sampaio-Maia",
+        "Philip W. J. Burnet"
+      ],
+      "source": "Frontiers in Neuroscience",
+      "identifier": "10.3389/fnins.2024.1386866",
+      "canonical_url": "https://doi.org/10.3389/fnins.2024.1386866"
+    },
+    {
+      "title": "Small Intestinal Bacterial Overgrowth (SIBO) and Twelve Groups of Related Diseases—Current State of Knowledge",
+      "authors": [
+        "Paulina Roszkowska",
+        "Emilia Klimczak",
+        "Ewa Ostrycharz",
+        "Aleksandra Rączka",
+        "Iwona Wojciechowska-Koszko",
+        "Andrzej Dybus",
+        "Yeong-Hsiang Cheng",
+        "Yu-Hsiang Yu",
+        "Szymon Mazgaj",
+        "Beata Hukowska-Szematowicz"
+      ],
+      "source": "Biomedicines",
+      "identifier": "10.3390/biomedicines12051030",
+      "canonical_url": "https://doi.org/10.3390/biomedicines12051030"
+    }
+  ],
+  "records": [
+    {
+      "id": "crc-microbiome-yadav-2024",
+      "title": "Gut Microbiome–Colorectal Cancer Relationship",
+      "synthesis": "This review examines the relationship between the gut microbiome and colorectal cancer (CRC), with emphasis on how microbial composition may influence tumor development, progression, treatment response, and emerging microbiome-directed interventions. The review presents the microbiome–CRC relationship as complex and bidirectional rather than as a simple single-cause pathway.",
+      "references": [
+        "10.3390/microorganisms12030484"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "diet-microbiota-duncanson-2024",
+      "title": "Diet-microbiota associations in gastrointestinal research: a systematic review",
+      "synthesis": "This systematic review examines relationships between human diet and gastrointestinal microbiota and, importantly, the limitations of current methods used to measure those relationships. The review synthesizes evidence from 38 systematic reviews and 106 primary studies that reported diet-microbiota associations in humans or human-derived laboratory models.\n\nThe authors organize dietary exposures into major categories including dietary patterns, carbohydrates and fiber, protein and amino acids, fat, micronutrients, bioactive compounds such as polyphenols, food additives, and individual foods.\n\nA central conclusion is that diet clearly influences gut microbial composition and function, but current dietary assessment methods are often designed around human digestion rather than microbial metabolism. As a result, many food components that are highly relevant to intestinal microbes are poorly measured or not represented in standard food-composition databases.\n\nThe review therefore emphasizes both biological findings and a methodological problem: better microbiota-specific nutrition research will require more precise dietary measurement, better alignment between dietary assessment and microbiome sampling, and integration of dietary, microbial, host, and metabolomic data.",
+      "references": [
+        "10.1080/19490976.2024.2350785"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "fmt-gut-microbiome-ghani-2024",
+      "title": "Faecal (or intestinal) microbiota transplant: a tool for repairing the gut microbiome",
+      "synthesis": "This review evaluates faecal microbiota transplantation (FMT), also called intestinal microbiota transplantation (IMT), as a strategy for restoring a disrupted gut microbiome. It emphasizes that the strongest and clearest clinical evidence for FMT is in recurrent Clostridioides difficile infection (rCDI), where FMT has become part of treatment algorithms in several guidelines. The review also considers a wide range of non-CDI uses, but stresses that efficacy outside recurrent CDI is substantially more variable and that routine use in most other indications is not currently established.\n\nThe article focuses on clinical, biological, and procedural factors that may influence FMT success, including donor and recipient characteristics, diet, microbiome engraftment, microbial functionality, treatment timing, route of administration, dosing, processing conditions, and single- versus multi-donor preparations. It also presents FMT as a translational discovery tool that can help identify mechanisms and support development of more targeted next-generation microbiome therapeutics.",
+      "references": [
+        "10.1080/19490976.2024.2423026"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "intestinal-barrier-matar-2024",
+      "title": "Intestinal Barrier Impairment, Preservation, and Repair: An Update",
+      "synthesis": "This review examines the intestinal barrier, intestinal permeability, factors that impair or preserve barrier function, the role of the gut microbiome and epigenetic regulation, and dietary or microbiota-related approaches that may support barrier repair. The authors emphasize that intestinal permeability is influenced by diet, microbial products, inflammation, host factors, medications, stress, and disease states, and that accurate measurement of permeability is essential when evaluating these relationships.",
+      "references": [
+        "10.3390/nu16203494"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "microbiome-gut-brain-costa-2024",
+      "title": "Importance of good hosting: reviewing the bi-directionality of the microbiome-gut-brain-axis",
+      "synthesis": "This mini review examines the microbiome-gut-brain axis as a genuinely bidirectional system. Its central argument is that research often emphasizes microbiome-to-gut-to-brain signaling while giving less attention to the reverse direction: brain-to-gut-to-microbiome signaling. The authors argue that altered gut microbial profiles observed in psychiatric or neurological disorders should not automatically be interpreted as the original cause of those disorders, because changes in brain function, stress physiology, behavior, diet, medication, immunity, gut motility, and host genetics can themselves alter the gut environment and microbial communities.\n\nThe review distinguishes two interacting directions:\n\n- Brain-to-gut-to-microbiome axis (BGMA): changes in brain function, stress, injury, behavior, treatment, and host physiology influence the gut environment and microbiome.\n- Microbiome-to-gut-to-brain axis (MGBA): microbial communities, metabolites, gut physiology, immunity, and related interventions influence brain function and behavior.\n\nThe review proposes that both directions may contribute to disease progression and recovery and that directionality should be considered when interpreting microbiome associations.",
+      "references": [
+        "10.3389/fnins.2024.1386866"
+      ],
+      "review_status": "draft"
+    },
+    {
+      "id": "sibo-related-diseases-roszkowska-2024",
+      "title": "Small Intestinal Bacterial Overgrowth (SIBO) and Twelve Groups of Related Diseases—Current State of Knowledge",
+      "synthesis": "This comprehensive review examines small intestinal bacterial overgrowth (SIBO), its diagnosis and management, and its reported relationships with diseases across twelve groups: gastrointestinal, autoimmune, cardiovascular, metabolic, endocrine, nephrological, dermatological, neurological, developmental, mental, genetic, and gastrointestinal cancer.\n\nThe review defines SIBO as an abnormal increase in bacterial number, an altered bacterial composition, or both within the small intestine. It emphasizes that diagnostic thresholds remain debated and that many reported disease associations vary in strength. Gastrointestinal disorders have the strongest evidence base, while several extraintestinal associations remain preliminary and require larger, more representative studies.",
+      "references": [
+        "10.3390/biomedicines12051030"
+      ],
+      "review_status": "draft"
+    }
+  ]
+}

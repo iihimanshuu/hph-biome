@@ -1,0 +1,151 @@
+Record ID: intestinal-barrier-matar-2024
+Title: Intestinal Barrier Impairment, Preservation, and Repair: An Update
+Authors: Ayah Matar; John A. Damianos; Kara J. Jencks; Michael Camilleri
+Source: Nutrients
+Year: 2024
+Volume: 16
+Article: 3494
+DOI: 10.3390/nu16203494
+Article type: Review
+Text type: Curated summary prepared from the source article
+Review status: draft
+License of source article: Creative Commons Attribution 4.0 (CC BY 4.0)
+Redistribution basis for this file: Original summarized text; the source article is not reproduced verbatim.
+
+SUMMARY
+
+This review examines the intestinal barrier, intestinal permeability, factors that impair or preserve barrier function, the role of the gut microbiome and epigenetic regulation, and dietary or microbiota-related approaches that may support barrier repair. The authors emphasize that intestinal permeability is influenced by diet, microbial products, inflammation, host factors, medications, stress, and disease states, and that accurate measurement of permeability is essential when evaluating these relationships.
+
+INTESTINAL BARRIER STRUCTURE AND FUNCTION
+
+The intestinal barrier is made up of several interacting components, including the mucus layer, commensal microbiota, the intestinal epithelium, and immune cells in the lamina propria. The epithelium contains enterocytes, goblet cells, enteroendocrine cells, and Paneth cells, each contributing to nutrient absorption, mucus production, hormonal regulation, antimicrobial defense, or barrier integrity.
+
+Tight junction proteins are central to controlling paracellular permeability. Important components discussed include zonula occludens proteins, claudins, junctional adhesion molecules, and related regulatory proteins. Barrier transport occurs through paracellular and transcellular pathways, and disruption of these mechanisms can increase permeability and disturb intestinal homeostasis.
+
+FACTORS ASSOCIATED WITH INCREASED PERMEABILITY
+
+The review discusses multiple factors that may impair barrier integrity, including:
+
+- high-fat dietary patterns;
+- some dietary emulsifiers;
+- alcohol;
+- certain medications such as NSAIDs and antibiotics;
+- pathogens;
+- inflammatory cytokines;
+- psychological or environmental stress;
+- metabolic disorders;
+- systemic disease;
+- bile acids and other surfactant-like substances.
+
+The review uses the term “leaky gut” in the context of increased intestinal permeability, but it also emphasizes the importance of objective measurement rather than relying on the label alone.
+
+HIGH-FAT DIET AND EMULSIFIERS
+
+Evidence summarized in the review suggests that high-fat intake can be associated with markers of increased intestinal permeability, including circulating endotoxin-related measures. However, individual studies have not always shown consistent changes using direct permeability tests.
+
+Emulsifiers such as carboxymethylcellulose and polysorbates have been associated in preclinical and in vitro studies with disruption of the mucus layer, altered microbial composition, reduced butyrate production, changes in tight-junction proteins, and increased permeability.
+
+The review also highlights a recent human feeding study in which a high-emulsifier diet did not simply worsen barrier function under all conditions. In that study, barrier function appeared improved under unstressed conditions but became more sensitive to acute stress. This finding illustrates that emulsifier effects in humans remain incompletely understood.
+
+MICROBIOME–BARRIER INTERACTIONS
+
+The gut microbiome is an active component of intestinal barrier regulation. Commensal microbes can support epithelial function, compete with pathogens, influence immune responses, and produce metabolites that affect barrier integrity.
+
+Short-chain fatty acids (SCFAs), especially acetate, propionate, and butyrate, are important products of microbial fermentation. The review describes SCFAs as supporting epithelial health, tight-junction integrity, mucus production, immune regulation, and a lower colonic pH that can limit some pathogenic organisms.
+
+Butyrate is particularly emphasized because it serves as an energy source for colonocytes and can influence inflammatory and epigenetic pathways.
+
+EPIGENETIC REGULATION
+
+The review describes several epigenetic mechanisms that may influence intestinal permeability, including DNA methylation, histone modification, non-coding RNAs, and chromatin remodeling.
+
+Stress-related inflammatory signaling has been associated in experimental models with altered expression of tight-junction proteins. Changes in microRNAs, including miR-29 family members, have also been linked to altered claudin expression and increased permeability in studies involving irritable bowel syndrome.
+
+Microbial metabolites can also interact with epigenetic pathways. For example, SCFAs can influence histone deacetylase activity, while other microbiota-derived molecules may affect epithelial gene regulation.
+
+DIETARY FIBER AND SCFAs
+
+Dietary fiber is one of the main dietary factors discussed as potentially supporting intestinal barrier function.
+
+Resistant oligosaccharides, non-starch polysaccharides, resistant starches, and other fermentable fibers can be metabolized by gut bacteria to generate SCFAs. These metabolites may improve epithelial integrity, mucin production, inflammatory regulation, and microbial ecology.
+
+Some human studies reviewed reported improvements in permeability-related measures following specific fiber or resistant-starch interventions, whereas others showed limited or no effect. The response depends on the fiber type, population, study design, and method used to assess permeability.
+
+POLYPHENOLS AND ANTHOCYANINS
+
+Polyphenols, including anthocyanins and ellagitannin-derived compounds, are discussed for their antioxidant, anti-inflammatory, microbiome-modulating, and potential barrier-supportive properties.
+
+Urolithins, which are microbial metabolites of ellagitannins, have shown effects on microbiome composition, oxidative stress, inflammation, and tight-junction-related pathways in experimental models. Interindividual differences in microbial metabolism may cause substantial variability in response.
+
+GLUTAMINE
+
+Glutamine and related amino-acid formulations have been investigated for effects on intestinal morphology, tight-junction proteins, inflammation, oxidative status, and microbiome diversity.
+
+The review summarizes several preclinical studies reporting improved barrier-related outcomes after glutamine supplementation. Much of this evidence is experimental, so it should not be interpreted as establishing a universal clinical treatment effect.
+
+VITAMIN D
+
+Vitamin D is discussed as a regulator of epithelial barrier integrity and antimicrobial defense.
+
+Experimental studies indicate that vitamin D signaling can affect tight-junction proteins such as ZO-1, occludin, and claudin-1. Associations have also been reported between active vitamin D metabolites and butyrate-producing gut bacteria.
+
+The review notes that both deficiency and inappropriate excess may have unfavorable effects in some models, and additional evidence is needed to define how vitamin D status relates to intestinal permeability in different populations.
+
+ZINC
+
+Zinc is described as another factor with a dose-dependent relationship to barrier and microbiome function.
+
+Zinc deficiency has been associated with altered microbial diversity, impaired nutrient-related pathways, and compromised barrier integrity. Appropriate zinc status may support barrier function, whereas excessive exposure has produced oxidative stress and adverse barrier effects in experimental models.
+
+PREBIOTICS
+
+Prebiotics are substrates selectively used by host microorganisms that confer a health benefit. Common examples include fructo-oligosaccharides, galacto-oligosaccharides, inulin-related compounds, and other fermentable substrates.
+
+Their proposed barrier effects include:
+
+- promoting beneficial microbial populations;
+- increasing SCFA production;
+- supporting mucus production;
+- modulating inflammation;
+- improving the intestinal microenvironment.
+
+Clinical evidence is mixed. Some studies reported reduced permeability after prebiotic interventions, whereas others found no significant effect. Differences in population, formulation, dose, duration, study design, and permeability measurement contribute to the inconsistent results.
+
+PROBIOTICS
+
+Probiotics may influence barrier integrity through tight-junction regulation, immune modulation, microbial competition, metabolite production, and changes in endogenous microbiota.
+
+The review discusses organisms such as Lactobacillus and Bifidobacterium species as examples used in experimental and clinical studies.
+
+However, evidence for probiotics reducing intestinal permeability is mixed. Findings vary substantially by strain or formulation, population, disease state, dose, treatment duration, and method used to measure permeability. The authors emphasize the need for larger, well-designed studies.
+
+SYNBIOTICS
+
+Synbiotics combine live microorganisms with substrates that are selectively utilized by microorganisms.
+
+Potential mechanisms include increased SCFA production, improved mucus production, tighter epithelial junctions, reduced inflammation, and competitive exclusion of pathogens.
+
+Clinical trials reviewed show varied outcomes. Some report improvements in permeability-related measures, while others report no effect. Methodological heterogeneity limits firm conclusions regarding which formulations are effective for specific populations.
+
+EVIDENCE LIMITATIONS AND UNCERTAINTIES
+
+- This is a narrative literature review and does not present new original data.
+- A substantial portion of mechanistic evidence comes from animal, organoid, or in vitro models.
+- Human studies vary considerably in population, disease state, intervention, dose, duration, and study design.
+- Methods used to measure intestinal permeability differ across studies, making comparisons difficult.
+- Findings for prebiotics, probiotics, synbiotics, emulsifiers, and several nutrients are not uniformly consistent.
+- Biomarkers such as zonulin, endotoxin-related measures, and urinary sugar tests do not necessarily provide interchangeable measures of intestinal permeability.
+- Associations between increased permeability and systemic disease do not by themselves establish that permeability is the primary cause of those diseases.
+- The authors emphasize the need for accurate in vivo measurements and longitudinal assessment of barrier changes.
+
+CONCLUSION
+
+The review presents intestinal permeability as an important component of gastrointestinal barrier function that is influenced by diet, microbiota, inflammation, epigenetic regulation, and host or environmental factors.
+
+Dietary fiber and microbial SCFAs are among the most consistently discussed barrier-supportive factors, while high-fat dietary patterns and some emulsifiers are associated with barrier disruption in portions of the literature. Glutamine, vitamin D, zinc, polyphenols, prebiotics, probiotics, and synbiotics may influence barrier function, but evidence varies by intervention and population.
+
+The authors argue that future progress requires better standardized and longitudinal measurements of intestinal permeability, alongside stronger studies that can clarify when dietary, microbial, or pharmacological approaches meaningfully restore barrier function.
+
+SOURCE NOTE
+
+This file is a condensed, curated summary of the cited review article for knowledge-retrieval development. It does not reproduce the complete article and should not be treated as medical advice, diagnostic guidance, or a treatment recommendation.

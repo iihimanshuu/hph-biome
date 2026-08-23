@@ -1,0 +1,212 @@
+Record ID: microbiome-gut-brain-costa-2024
+Title: Importance of good hosting: reviewing the bi-directionality of the microbiome-gut-brain-axis
+Authors: Carolina F. F. A. Costa; Joana Ferreira-Gomes; Fernando Barbosa; Benedita Sampaio-Maia; Philip W. J. Burnet
+Source: Frontiers in Neuroscience
+Year: 2024
+Volume: 18
+Article: 1386866
+DOI: 10.3389/fnins.2024.1386866
+Article type: Mini Review
+Text type: Curated summary prepared from the source article
+Review status: draft
+License of source article: Creative Commons Attribution (CC BY), as stated by the article
+Redistribution basis for this file: Original summarized text; the source article is not reproduced verbatim.
+
+SUMMARY
+
+This mini review examines the microbiome-gut-brain axis as a genuinely bidirectional system. Its central argument is that research often emphasizes microbiome-to-gut-to-brain signaling while giving less attention to the reverse direction: brain-to-gut-to-microbiome signaling. The authors argue that altered gut microbial profiles observed in psychiatric or neurological disorders should not automatically be interpreted as the original cause of those disorders, because changes in brain function, stress physiology, behavior, diet, medication, immunity, gut motility, and host genetics can themselves alter the gut environment and microbial communities.
+
+The review distinguishes two interacting directions:
+
+- Brain-to-gut-to-microbiome axis (BGMA): changes in brain function, stress, injury, behavior, treatment, and host physiology influence the gut environment and microbiome.
+- Microbiome-to-gut-to-brain axis (MGBA): microbial communities, metabolites, gut physiology, immunity, and related interventions influence brain function and behavior.
+
+The review proposes that both directions may contribute to disease progression and recovery and that directionality should be considered when interpreting microbiome associations.
+
+ASSOCIATIONS DO NOT ESTABLISH CAUSATION
+
+Altered gut microbiome composition has been reported in depression, anxiety, schizophrenia, bipolar disorder, autism spectrum disorder, Parkinson’s disease, dementia, epilepsy, migraine, and other neurological or psychiatric conditions.
+
+However, the review stresses that cause and effect are often unclear. Microbial diversity and taxonomic findings vary between studies and between disorders. For example, changes in microbial richness or diversity reported in depression and schizophrenia are not fully consistent across studies.
+
+The authors also caution against treating “dysbiosis” as a simple disease-specific state. The gut microbiome is dynamic and responds to diet, stress, social interaction, medication, aging, host physiology, and other non-pathological influences. An altered microbiome observed in a patient may therefore reflect the illness, its consequences, its treatment, or host behavior rather than represent the initiating cause.
+
+BRAIN-TO-GUT-TO-MICROBIOME SIGNALING
+
+The review highlights several mechanisms through which altered brain function may influence the gut microbiome.
+
+STRESS AND THE HPA AXIS
+
+Psychological and physiological stress activates the hypothalamic-pituitary-adrenal (HPA) axis and changes circulating stress hormones.
+
+Experimental evidence discussed in the review suggests that stress hormones can alter microbial composition, intestinal permeability, and bacterial adherence to the intestinal mucosa. Catecholamines such as norepinephrine may also influence bacterial behavior and adhesion.
+
+The authors specifically caution that increased intestinal permeability, sometimes described as “leaky gut,” has not been established as a general causal explanation for brain disorders. In the context of this review, stress-related permeability changes are considered one possible mechanism through which the host environment could alter microbial communities.
+
+Stress-related microbiome changes may later feed back into metabolism, immunity, and brain function, creating a bidirectional loop.
+
+BRAIN INJURY AND NEUROPATHOLOGY
+
+Neurological injuries provide evidence for top-down effects on the gut.
+
+Traumatic brain injury can alter autonomic and enteric nervous system communication, gastric emptying, intestinal smooth-muscle function, motility, permeability, behavior, mobility, and diet. These changes can alter the environment in which gut microorganisms live.
+
+Animal studies have reported microbiome changes soon after traumatic brain injury. Similar associations have been reported after ischemic stroke.
+
+The review argues that these observations show why microbiome abnormalities following neurological disease should not automatically be assumed to precede the disease. In some cases, central pathology may itself trigger the microbial change.
+
+At the same time, once microbial communities are altered, they may participate in inflammatory and metabolic processes that affect subsequent disease progression.
+
+INFLAMMATION AND IMMUNITY
+
+The immune system is an important communication route between brain, gut, and microbiome.
+
+Central or peripheral inflammation can change intestinal physiology and microbial colonization. Conversely, altered microbial communities may contribute to local and systemic inflammatory signaling.
+
+The review describes a possible feedback pathway in which intestinal inflammation, microbial metabolites, and increased barrier permeability can influence circulating inflammatory mediators and potentially affect blood-brain barrier and neuroimmune signaling.
+
+The authors also discuss host immune-related genes as possible determinants of microbiome composition. This reinforces the idea that host biology can shape microbial communities rather than microbiome composition being independent of the host.
+
+BEHAVIOR, DIET, AND SOCIAL INTERACTION
+
+Behavior is presented as an important but often overlooked mediator of microbiome differences in brain disorders.
+
+Psychiatric and neurological illnesses may change:
+
+- appetite;
+- food selection;
+- physical activity;
+- daily routines;
+- sleep and stress patterns;
+- social interaction;
+- mobility.
+
+These changes can affect gut microbial composition.
+
+The review notes that people with severe mental illness may, on average, have dietary patterns with more processed foods, sugar, and calories and less fruit, vegetables, and fiber. Such dietary differences can themselves influence microbial communities.
+
+Social behavior may also affect exposure to and transmission of microbes. Therefore, a microbiome difference associated with a psychiatric condition could partly reflect altered behavior or environment.
+
+NEUROTRANSMITTERS AND GUT PHYSIOLOGY
+
+Neurotransmitters such as serotonin, dopamine, epinephrine, and norepinephrine influence gastrointestinal function.
+
+The review discusses their effects on:
+
+- intestinal motility;
+- blood flow;
+- nutrient absorption;
+- innate immunity;
+- mucus production;
+- bacterial adhesion;
+- microbial composition.
+
+Gut motility and mucus are especially important because they shape microbial attachment sites, nutrient availability, microbial density, and community structure.
+
+The microbiome can also influence concentrations of neurotransmitter-related compounds in the gut, reinforcing the bidirectional nature of the system.
+
+HOST GENETICS
+
+Host genetics may influence both brain disorders and the intestinal environment.
+
+The review discusses genetic associations that may affect immune function, gut physiology, and microbial colonization. Some genes have been associated with both psychiatric phenotypes and particular gut microbial patterns.
+
+This creates an important confounding possibility: a host genetic factor may influence both brain function and microbiome composition, producing an association between microbiome and disease without one directly causing the other.
+
+MICROBIOME-TO-GUT-TO-BRAIN SIGNALING
+
+The reverse direction, from microbiome to brain, is also supported by experimental and clinical observations.
+
+Possible mechanisms include:
+
+- microbial metabolites;
+- short-chain fatty acids;
+- immune modulation;
+- intestinal barrier effects;
+- vagal signaling;
+- neurotransmitter-related pathways;
+- changes in host metabolism.
+
+Animal fecal-transfer experiments provide evidence that microbial communities or microbial factors can transmit some behavioral or cognitive characteristics from donor animals to recipients.
+
+The review emphasizes, however, that such experiments demonstrate that the microbiome can influence behavior; they do not prove that microbiome disruption was the original cause of the donor’s disease.
+
+DIETARY AND MICROBIOME-DIRECTED INTERVENTIONS
+
+The review discusses prebiotics, probiotics, synbiotics, postbiotics, dietary changes, and fecal microbiota transplantation as strategies that can modify microbial communities and potentially influence brain-related outcomes.
+
+Some studies report improvements in mood, cognition, sleep, stress, or neurological symptoms after microbiome-directed interventions.
+
+The authors view the MGBA as a potentially versatile therapeutic pathway because changing the gut microbiome may influence several aspects of host metabolism and immunity simultaneously.
+
+However, the review does not establish these interventions as universal or disease-specific treatments. Effects vary by condition and study, and much of the mechanistic evidence remains experimental.
+
+FECAL MICROBIOTA TRANSPLANTATION
+
+Animal fecal-transfer studies are used in the review as strong evidence that microbial communities can influence host behavior and neurological function.
+
+Recipients of microbiota from donors with altered behavioral or neurological phenotypes may develop related changes, while transfer from healthier donors can improve some outcomes in experimental models.
+
+The authors caution that these findings demonstrate microbiome-to-brain influence but do not prove that microbiome abnormalities initiated the original disease.
+
+PSYCHOTROPIC AND NEUROLOGICAL MEDICATIONS
+
+Medication is another source of bidirectionality.
+
+Psychotropic medicines can improve psychiatric symptoms but may also directly or indirectly alter the gut microbiome. The review discusses reports of reduced microbial diversity or changes in beneficial bacterial groups associated with psychotropic, analgesic, or anticonvulsant therapies.
+
+This means that microbiome profiles measured in treated patients may reflect medication exposure as well as the underlying disorder.
+
+The review also considers the possibility that combining conventional therapies with microbiome-supporting interventions could be useful, but this remains an area requiring further evidence.
+
+CONCEPTUAL MODEL OF BIDIRECTIONALITY
+
+The paper’s central conceptual model can be summarized as follows:
+
+Brain disorder, injury, stress, host genes, medication, and behavior
+        ↓
+changes in autonomic/neuroendocrine signaling, immunity, diet, motility, and gut environment
+        ↓
+altered microbiome
+        ↓
+changes in microbial metabolites, immunity, inflammation, and gut-brain signaling
+        ↓
+possible worsening or modification of brain dysfunction
+
+The reverse may also occur:
+
+healthy or restored microbiome
+        ↓
+improved microbial metabolites, immunity, metabolism, and epithelial function
+        ↓
+improved gut-to-brain signaling
+        ↓
+possible support of neurological or psychological recovery
+
+The review therefore argues against treating the microbiome as either exclusively a cause or exclusively an effect.
+
+KEY LIMITATIONS AND UNCERTAINTIES
+
+- Many microbiome findings in psychiatric and neurological disorders are associative.
+- Microbial diversity results are inconsistent across studies and conditions.
+- The term “dysbiosis” can oversimplify a dynamic microbiome that changes with diet, behavior, medication, stress, aging, and environment.
+- Animal fecal-transfer experiments demonstrate biological influence but do not establish the origin of human disease.
+- Brain disorders themselves can alter diet, mobility, social interaction, stress physiology, gut motility, and medication exposure, all of which can change microbial composition.
+- Host genetics and immune regulation can influence both brain function and the microbiome and may confound apparent disease-microbiome relationships.
+- Increased intestinal permeability has not been established as a general causal mechanism of brain disorders.
+- Microbiome-directed interventions show therapeutic potential, but the evidence does not justify treating them as universal established therapies for psychiatric or neurological disorders.
+- The relative contribution of BGMA versus MGBA signaling remains underexplored.
+
+CONCLUSION
+
+The review argues that the microbiome-gut-brain axis should be interpreted as a bidirectional host-microbe system.
+
+Changes in brain function can disrupt brain-to-gut-to-microbiome signaling and alter microbial communities. Those altered communities may then contribute to inflammation, metabolism, gut physiology, and brain signaling, potentially influencing disease progression.
+
+Conversely, microbiome-to-gut-to-brain signaling may provide a useful therapeutic route because microbial communities are comparatively accessible to dietary and microbiome-directed modulation.
+
+The most important interpretive message is that an altered microbiome in a neurological or psychiatric disorder is not, by itself, evidence that the microbiome caused the disorder. Future studies should examine both directions of communication and account for host physiology, behavior, genetics, diet, stress, and treatment when interpreting microbiome findings.
+
+SOURCE NOTE
+
+This file is a condensed, curated summary of the cited mini review for knowledge-retrieval development. It does not reproduce the complete article and should not be treated as medical advice, diagnostic guidance, or a treatment recommendation.
